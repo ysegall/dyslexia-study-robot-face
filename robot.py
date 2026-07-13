@@ -27,7 +27,7 @@ class RobotFace:
         
         self.is_blinking = False
         self.blink_timer = 0
-        self.blink_duration = 120  # ms (slightly faster, snappier)
+        self.blink_duration = 120  # ms
         self.blink_interval = 3500 # ms
         
         # Mouth configs
@@ -86,14 +86,15 @@ class RobotFace:
             targ_x, targ_y = self.target_points[i]
             self.current_points[i] = [curr_x + (targ_x - curr_x) * blend, curr_y + (targ_y - curr_y) * blend]
 
-    def _compute_bezier_points(self, p0, p1, p2, steps=25):
+    def _compute_bezier_points(self, p0, p1, p2, steps=80):
+        """Generates highly-dense points along the Bezier curve to eliminate gaps."""
         points = []
         for i in range(steps + 1):
             t = i / steps
             mt = 1 - t
             x = mt**2 * p0[0] + 2 * mt * t * p1[0] + t**2 * p2[0]
             y = mt**2 * p0[1] + 2 * mt * t * p1[1] + t**2 * p2[1]
-            points.append((int(x), int(y)))
+            points.append((x, y)) 
         return points
 
     def _draw_aa_filled_ellipse(self, surface, cx, cy, rx, ry, color):
@@ -119,43 +120,48 @@ class RobotFace:
         right_cx = int(self.width * 0.72)
         
         if ry > 2:
-            # Shadow backing for depth
             self._draw_aa_filled_ellipse(surface, left_cx, self.eye_y + 4, rx, ry, self.color_accent)
             self._draw_aa_filled_ellipse(surface, right_cx, self.eye_y + 4, rx, ry, self.color_accent)
-            # Main eye bodies
             self._draw_aa_filled_ellipse(surface, left_cx, self.eye_y, rx, ry, self.color_face)
             self._draw_aa_filled_ellipse(surface, right_cx, self.eye_y, rx, ry, self.color_face)
         else:
-            # When fully blinking, draw an aesthetic clean flat line marker
             pygame.draw.line(surface, self.color_face, (left_cx - rx, self.eye_y), (left_cx + rx, self.eye_y), 4)
             pygame.draw.line(surface, self.color_face, (right_cx - rx, self.eye_y), (right_cx + rx, self.eye_y), 4)
 
         # 3. Compute continuous mouth path vector
-        src_pts = [(int(self.mouth_cx + pt[0]), int(self.mouth_cy + pt[1])) for pt in self.current_points]
+        src_pts = [(self.mouth_cx + pt[0], self.mouth_cy + pt[1]) for pt in self.current_points]
             
         curve_points = []
+        # Using steps=80 gives us ~320 points across the mouth loop
         curve_points.extend(self._compute_bezier_points(src_pts[7], src_pts[0], src_pts[1]))
         curve_points.extend(self._compute_bezier_points(src_pts[1], src_pts[2], src_pts[3]))
         curve_points.extend(self._compute_bezier_points(src_pts[3], src_pts[4], src_pts[5]))
         curve_points.extend(self._compute_bezier_points(src_pts[5], src_pts[6], src_pts[7]))
 
-        # Remove duplicate joined points along the contiguous loop profile
-        clean_points = []
-        for pt in curve_points:
-            if not clean_points or clean_points[-1] != pt:
-                clean_points.append(pt)
+        # 4. High-Density Solid Supersampled Render
+        mouth_w, mouth_h = 460, 240
+        supersample_surf = pygame.Surface((mouth_w * 2, mouth_h * 2), pygame.SRCALPHA)
+        
+        ss_cx, ss_cy = mouth_w, mouth_h
+        radius_ss = self.line_thickness  # 14px 1x radius becomes 14px radius (28px diameter) at 2x
 
-        # 4. High-quality Thick Ribbon rendering via filled overlapping steps
-        brush_radius = max(1, self.line_thickness // 2)
-        for pt in clean_points:
-            pygame.gfxdraw.filled_circle(surface, pt[0], pt[1], brush_radius, self.color_face)
-            pygame.gfxdraw.aacircle(surface, pt[0], pt[1], brush_radius, self.color_face)
+        # Draw 100% solid circles on our transparent canvas.
+        # Overlapping solid circles do not create compound alpha artifacts!
+        for pt in curve_points:
+            rx = int((pt[0] - self.mouth_cx) * 2 + ss_cx)
+            ry = int((pt[1] - self.mouth_cy) * 2 + ss_cy)
+            pygame.draw.circle(supersample_surf, self.color_face, (rx, ry), radius_ss)
+
+        # Smooth scale back down to 1x.
+        # Pygame's downsampler filters the solid edge perfectly, giving gorgeous AA with no artifacts.
+        smooth_mouth = pygame.transform.smoothscale(supersample_surf, (mouth_w, mouth_h))
+        surface.blit(smooth_mouth, (self.mouth_cx - mouth_w // 2, self.mouth_cy - mouth_h // 2))
 
 
 def main():
     pygame.init()
     screen = pygame.display.set_mode((1024, 600))
-    pygame.display.set_caption("Robot Face (Enhanced)")
+    pygame.display.set_caption("Robot Face (Flawless Super-Density AA)")
     clock = pygame.time.Clock()
 
     bot_face = RobotFace()
