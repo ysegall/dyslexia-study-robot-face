@@ -200,7 +200,7 @@ def main():
     current_time_secs = 0.0
     audio_start_timestamp_offset = 0.0  
     total_audio_length = 0.0
-    LOOK_AHEAD_SECS = 0.07
+    LOOK_AHEAD_SECS = 0.05
     
     dragging_pbar = False
     was_playing_before_drag = False
