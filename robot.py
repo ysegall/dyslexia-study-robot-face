@@ -32,7 +32,7 @@ class RobotFace:
         
         # Mouth configs
         self.mouth_cx = 512
-        self.mouth_cy = 420
+        self.mouth_cy = 400
         self.line_thickness = 14
         self.interpolation_speed = 0.45 # Smoother transition damping
         

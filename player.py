@@ -12,21 +12,25 @@ CONFIGS = {
     "TEXT_1": {
         "man": {
             "wav_path": "audio1_man.wav",
-            "cues_path": "cues1_man.txt"
+            "cues_path": "cues1_man.txt",
+            "words_path": "cues1_man_words.json"
         },
         "woman": {
             "wav_path": "audio1_woman.wav",
-            "cues_path": "cues1_woman.txt"
+            "cues_path": "cues1_woman.txt",
+            "words_path": "cues1_woman_words.json"
         }
     },
     "TEXT_2": {
         "man": {
             "wav_path": "audio2_man.wav",
-            "cues_path": "cues2_man.txt"
+            "cues_path": "cues2_man.txt",
+            "words_path": "cues2_man_words.json"
         },
         "woman": {
             "wav_path": "audio2_woman.wav",
-            "cues_path": "cues2_woman.txt"
+            "cues_path": "cues2_woman.txt",
+            "words_path": "cues2_woman_words.json"
         }
     }
 }
@@ -82,6 +86,91 @@ def draw_progress_bar(screen, x, y, width, height, current_time, total_time, alp
     if alpha < 255:
         screen.blit(pbar_surface, (x - 12, y - 12))
 
+def get_subtitles_segment(word_list, current_time, window_size=2):
+    """
+    Finds the active word and returns a tuple:
+    (preceding_words, active_word, succeeding_words)
+    """
+    if not word_list:
+        return "", "", ""
+        
+    active_idx = -1
+    for i, w in enumerate(word_list):
+        if w["start"] <= current_time <= w["end"]:
+            active_idx = i
+            break
+        # Fallback to closest preceding word if in a silent gap
+        if w["end"] <= current_time:
+            active_idx = i
+
+    if active_idx == -1:
+        return "", "", ""
+
+    # Grab context words around the active word
+    start_pre = max(0, active_idx - window_size)
+    pre_words = " ".join([w["word"] for w in word_list[start_pre:active_idx]])
+    
+    active_word = word_list[active_idx]["word"]
+    
+    end_post = min(len(word_list), active_idx + 1 + window_size)
+    post_words = " ".join([w["word"] for w in word_list[active_idx + 1:end_post]])
+    
+    return pre_words, active_word, post_words
+
+def get_chunked_subtitles(word_list, current_time, chunk_size=4):
+    """
+    Groups words into fixed visual blocks of 'chunk_size' items.
+    The block remains static on screen until all words inside it are read.
+    """
+    if not word_list:
+        return "", "", ""
+        
+    active_idx = -1
+    for i, w in enumerate(word_list):
+        if w["start"] <= current_time <= w["end"]:
+            active_idx = i
+            break
+        if w["end"] <= current_time:
+            active_idx = i
+
+    if active_idx == -1:
+        return "", "", ""
+
+    # Math lock to keep boundaries static until the index completely crosses thresholds
+    chunk_idx = active_idx // chunk_size
+    start_idx = chunk_idx * chunk_size
+    end_idx = min(len(word_list), start_idx + chunk_size)
+
+    # Grab segment portions strictly bound inside the local block boundary
+    pre_words = " ".join([w["word"] for w in word_list[start_idx:active_idx]])
+    active_word = word_list[active_idx]["word"]
+    post_words = " ".join([w["word"] for w in word_list[active_idx + 1:end_idx]])
+    
+    return pre_words, active_word, post_words
+
+
+# --- NEW: UNIFIED RENDERING REFACTOR ---
+def draw_subtitles(screen, word_list, current_time, font, screen_width, sub_y):
+    """Handles parsing and drawing of text segments cleanly in a single spot."""
+    if not word_list:
+        return
+        
+    pre, active, post = get_chunked_subtitles(word_list, current_time, chunk_size=4)
+
+    # Render surfaces
+    pre_surf = font.render(pre + " " if pre else "", True, (100, 116, 139))      # Dim Slate Gray
+    active_surf = font.render(active, True, (251, 251, 251))                     # Ultra Bright White[cite: 8]
+    post_surf = font.render(" " + post if post else "", True, (100, 116, 139))    # Dim Slate Gray
+    
+    # Calculate widths to guarantee accurate optical centering
+    total_w = pre_surf.get_width() + active_surf.get_width() + post_surf.get_width()
+    start_x = (screen_width - total_w) // 2
+    
+    # Paint onto the primary screen context
+    screen.blit(pre_surf, (start_x, sub_y))
+    screen.blit(active_surf, (start_x + pre_surf.get_width(), sub_y))
+    screen.blit(post_surf, (start_x + pre_surf.get_width() + active_surf.get_width(), sub_y))
+
 def main():
     pygame.mixer.pre_init(frequency=44100, size=-16, channels=2, buffer=512)
     os.environ['SDL_RENDER_SCALE_QUALITY'] = 'linear'
@@ -93,8 +182,14 @@ def main():
     pygame.display.set_caption("Robot Face Controller")
     clock = pygame.time.Clock()
 
+    try:
+        sub_font = pygame.font.SysFont("comicsansms", 26, bold=True)
+    except:
+        sub_font = pygame.font.SysFont("arial", 26, bold=True)
+
     bot_face = RobotFace()
     state = "SELECTING"
+    current_text_words = []
     
     selected_config_key = None
     current_voice = "man"  # Keeps track of global voice selection ("man" or "woman")
@@ -122,6 +217,8 @@ def main():
     pm_btn_size = 80
     voice_btn_width = 120  # Widened specifically so "WOMAN" doesn't clip or spill out
     menu_gap = 24
+
+    SUBTITLE_Y_POSITION = 472
     
     # Start Audio Button - Centered perfectly in the middle of the window
     play_btn = Button(
@@ -160,7 +257,7 @@ def main():
     
     pb_w, pb_h = int(SCREEN_WIDTH * 0.85), 12
     pb_x = (SCREEN_WIDTH - pb_w) // 2
-    pb_y = SCREEN_HEIGHT - 80
+    pb_y = SCREEN_HEIGHT - 65
     pbar_rect = pygame.Rect(pb_x, pb_y - 15, pb_w, pb_h + 30)
 
     try:
@@ -194,6 +291,13 @@ def main():
                     selected_config_key = selection
                     cfg = CONFIGS[selection][current_voice]
                     wav_path = cfg["wav_path"]
+
+                    word_json_path = cfg["words_path"]
+                    if os.path.exists(word_json_path):
+                        with open(word_json_path, "r", encoding="utf-8") as f:
+                            current_text_words = json.load(f)
+                    else:
+                        current_text_words = []
                     
                     mouth_cues = load_mouth_cues(cfg["cues_path"])
                     start_times = [cue["start"] for cue in mouth_cues]
@@ -258,6 +362,13 @@ def main():
                             # Reload configurations with the newly toggled voice structure
                             cfg = CONFIGS[selected_config_key][current_voice]
                             wav_path = cfg["wav_path"]
+                            word_json_path = cfg["words_path"]
+                            if os.path.exists(word_json_path):
+                                with open(word_json_path, "r", encoding="utf-8") as f:
+                                    current_text_words = json.load(f)
+                            else:
+                                current_text_words = []
+                                
                             mouth_cues = load_mouth_cues(cfg["cues_path"])
                             start_times = [cue["start"] for cue in mouth_cues]
                             
@@ -317,6 +428,8 @@ def main():
             bot_face.set_shape("X")
             bot_face.update(dt)
             bot_face.draw(screen)
+
+            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
             overlay.fill((15, 23, 42, 200)) 
@@ -346,6 +459,8 @@ def main():
                 
             bot_face.update(dt)
             bot_face.draw(screen)
+
+            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             draw_progress_bar(screen, pb_x, pb_y, pb_w, pb_h, current_time_secs, total_audio_length, alpha=alpha)
 
@@ -358,6 +473,8 @@ def main():
                 bot_face.update(dt)
                 
             bot_face.draw(screen)
+
+            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
             overlay.fill((15, 23, 42, 200)) 
