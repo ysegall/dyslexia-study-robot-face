@@ -10,27 +10,27 @@ from menu_assets import Button, TextSelectionScreen
 # Updated CONFIGS with 2 keys per text (man, woman)
 CONFIGS = {
     "TEXT_1": {
-        "man": {
-            "wav_path": "audio1_man.wav",
-            "cues_path": "cues1_man.txt",
-            "words_path": "cues1_man_words.json"
+        "man": { # /home/robotics/Downloads/
+            "wav_path": "/home/robotics/Downloads/audio1_man.wav",
+            "cues_path": "/home/robotics/Downloads/cues1_man.txt",
+            "words_path": "/home/robotics/Downloads/cues1_man_words.json"
         },
         "woman": {
-            "wav_path": "audio1_woman.wav",
-            "cues_path": "cues1_woman.txt",
-            "words_path": "cues1_woman_words.json"
+            "wav_path": "/home/robotics/Downloads/audio1_woman.wav",
+            "cues_path": "/home/robotics/Downloads/cues1_woman.txt",
+            "words_path": "/home/robotics/Downloads/cues1_woman_words.json"
         }
     },
     "TEXT_2": {
         "man": {
-            "wav_path": "audio2_man.wav",
-            "cues_path": "cues2_man.txt",
-            "words_path": "cues2_man_words.json"
+            "wav_path": "/home/robotics/Downloads/audio2_man.wav",
+            "cues_path": "/home/robotics/Downloads/cues2_man.txt",
+            "words_path": "/home/robotics/Downloads/cues2_man_words.json"
         },
         "woman": {
-            "wav_path": "audio2_woman.wav",
-            "cues_path": "cues2_woman.txt",
-            "words_path": "cues2_woman_words.json"
+            "wav_path": "/home/robotics/Downloads/audio2_woman.wav",
+            "cues_path": "/home/robotics/Downloads/cues2_woman.txt",
+            "words_path": "/home/robotics/Downloads/cues2_woman_words.json"
         }
     }
 }
@@ -38,6 +38,7 @@ CONFIGS = {
 def load_mouth_cues(cues_path):
     if not os.path.exists(cues_path):
         print(f"Error: Cue file not found at '{cues_path}'")
+        quit()
         return []
     try:
         with open(cues_path, 'r', encoding='utf-8') as f:
@@ -172,7 +173,16 @@ def draw_subtitles(screen, word_list, current_time, font, screen_width, sub_y):
     screen.blit(post_surf, (start_x + pre_surf.get_width() + active_surf.get_width(), sub_y))
 
 def main():
-    pygame.mixer.pre_init(frequency=44100, size=-16, channels=2, buffer=512)
+    TARGET_DEVICE = "Whammo 2.0 Speaker" 
+    
+    pygame.mixer.pre_init(
+        frequency=44100, 
+        size=-16, 
+        channels=2, 
+        buffer=512, 
+        devicename=TARGET_DEVICE
+    )
+
     os.environ['SDL_RENDER_SCALE_QUALITY'] = 'linear'
     pygame.init()
     pygame.mixer.init()
