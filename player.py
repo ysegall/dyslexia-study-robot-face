@@ -7,30 +7,32 @@ import pygame
 from robot import RobotFace
 from menu_assets import Button, TextSelectionScreen
 
-# Updated CONFIGS with 2 keys per text (man, woman)
+prefix = '/home/robotics/Downloads/'
+# prefix = ''
+
 CONFIGS = {
     "TEXT_1": {
         "man": { # /home/robotics/Downloads/
-            "wav_path": "/home/robotics/Downloads/audio1_man.wav",
-            "cues_path": "/home/robotics/Downloads/cues1_man.txt",
-            "words_path": "/home/robotics/Downloads/cues1_man_words.json"
+            "wav_path": prefix + "audio1_man.wav",
+            "cues_path": prefix + "cues1_man.txt",
+            "words_path": prefix + "cues1_man_words.json"
         },
         "woman": {
-            "wav_path": "/home/robotics/Downloads/audio1_woman.wav",
-            "cues_path": "/home/robotics/Downloads/cues1_woman.txt",
-            "words_path": "/home/robotics/Downloads/cues1_woman_words.json"
+            "wav_path": prefix + "audio1_woman.wav",
+            "cues_path": prefix + "cues1_woman.txt",
+            "words_path": prefix + "cues1_woman_words.json"
         }
     },
     "TEXT_2": {
         "man": {
-            "wav_path": "/home/robotics/Downloads/audio2_man.wav",
-            "cues_path": "/home/robotics/Downloads/cues2_man.txt",
-            "words_path": "/home/robotics/Downloads/cues2_man_words.json"
+            "wav_path": prefix + "audio2_man.wav",
+            "cues_path": prefix + "cues2_man.txt",
+            "words_path": prefix + "cues2_man_words.json"
         },
         "woman": {
-            "wav_path": "/home/robotics/Downloads/audio2_woman.wav",
-            "cues_path": "/home/robotics/Downloads/cues2_woman.txt",
-            "words_path": "/home/robotics/Downloads/cues2_woman_words.json"
+            "wav_path": prefix + "audio2_woman.wav",
+            "cues_path": prefix + "cues2_woman.txt",
+            "words_path": prefix + "cues2_woman_words.json"
         }
     }
 }
@@ -160,7 +162,7 @@ def draw_subtitles(screen, word_list, current_time, font, screen_width, sub_y):
 
     # Render surfaces
     pre_surf = font.render(pre + " " if pre else "", True, (100, 116, 139))      # Dim Slate Gray
-    active_surf = font.render(active, True, (251, 251, 251))                     # Ultra Bright White[cite: 8]
+    active_surf = font.render(active, True, (251, 251, 251))                     # Ultra Bright White
     post_surf = font.render(" " + post if post else "", True, (100, 116, 139))    # Dim Slate Gray
     
     # Calculate widths to guarantee accurate optical centering
@@ -356,7 +358,7 @@ def main():
                         pct = (event.pos[0] - pb_x) / pb_w
                         current_time_secs = max(0.0, min(total_audio_length, pct * total_audio_length))
                     else:
-                        if pause_buttons["resume"].is_clicked(event):
+                        if select_btn_clicked := pause_buttons["resume"].is_clicked(event):
                             pygame.mixer.music.unpause()
                             state = "PLAYING"
                             inactive_timer = 0.0
@@ -388,14 +390,17 @@ def main():
                                 sound = pygame.mixer.Sound(wav_path)
                                 total_audio_length = sound.get_length()
                                 
+                                # --- THE FIX: Align the timing offset with the new play start point ---
+                                audio_start_timestamp_offset = current_time_secs
+                                
                                 # Play and immediately pause to accurately sync track head position
                                 pygame.mixer.music.play(start=current_time_secs)
                                 pygame.mixer.music.pause()
                             else:
                                 print(f"Warning: Audio file '{wav_path}' not found.")
                                 total_audio_length = 0.0
-                            
-                        elif pause_buttons["exit"].is_clicked(event):
+
+                        elif pause_buttons['exit'].is_clicked(event):
                             running = False
 
             if event.type == pygame.MOUSEBUTTONUP and event.button == 1:
@@ -458,7 +463,8 @@ def main():
                     if elapsed_audio_secs <= 0.0:
                         current_time_secs = audio_start_timestamp_offset
                     else:
-                        current_time_secs = (elapsed_audio_secs * VISUAL_SPEED_MULTIPLIER) + audio_start_timestamp_offset
+                        # --- CAPTIONS RUN NORMAL SPEED (1.0x) ---
+                        current_time_secs = elapsed_audio_secs + audio_start_timestamp_offset
                     
                     if current_time_secs > total_audio_length:
                         current_time_secs = total_audio_length
@@ -467,8 +473,15 @@ def main():
                         bot_face.set_shape("X")
                         state = "STOPPED"
             
+            # --- ONLY THE FACE RUNS AT THE MULTIPLIER SPEED (0.997x) ---
             if not dragging_pbar:
-                active_viseme = get_current_viseme_fast(mouth_cues, start_times, current_time_secs + LOOK_AHEAD_SECS)
+                elapsed_audio_secs = pygame.mixer.music.get_pos() / 1000.0
+                if elapsed_audio_secs <= 0.0:
+                    face_time_secs = audio_start_timestamp_offset
+                else:
+                    face_time_secs = (elapsed_audio_secs * VISUAL_SPEED_MULTIPLIER) + audio_start_timestamp_offset
+                
+                active_viseme = get_current_viseme_fast(mouth_cues, start_times, face_time_secs + LOOK_AHEAD_SECS)
             else:
                 active_viseme = get_current_viseme_fast(mouth_cues, start_times, current_time_secs)
 
@@ -477,6 +490,7 @@ def main():
             bot_face.update(dt)
             bot_face.draw(screen)
 
+            # Subtitles and Progress Bar now follow real-time speed seamlessly
             draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             draw_progress_bar(screen, pb_x, pb_y, pb_w, pb_h, current_time_secs, total_audio_length, alpha=alpha)
