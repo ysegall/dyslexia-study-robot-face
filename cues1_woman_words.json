@@ -1,2687 +1,2622 @@
 [
     {
         "word": "Changes",
-        "start": 0.111,
-        "end": 0.451
+        "start": 0.271,
+        "end": 0.632
     },
     {
         "word": "to",
-        "start": 0.512,
-        "end": 0.592
+        "start": 0.692,
+        "end": 0.792
     },
     {
         "word": "industry",
-        "start": 0.652,
-        "end": 1.052
+        "start": 0.832,
+        "end": 1.292
     },
     {
         "word": "after",
-        "start": 1.192,
-        "end": 1.393
+        "start": 1.452,
+        "end": 1.653
     },
     {
         "word": "the",
-        "start": 1.433,
-        "end": 1.513
+        "start": 1.693,
+        "end": 1.773
     },
     {
         "word": "Civil",
-        "start": 1.573,
-        "end": 1.813
+        "start": 1.833,
+        "end": 2.113
     },
     {
         "word": "War",
-        "start": 1.853,
-        "end": 2.053
+        "start": 2.153,
+        "end": 2.453
     },
     {
         "word": "brought",
-        "start": 2.234,
-        "end": 2.494
-    },
-    {
-        "word": "with",
-        "start": 2.574,
-        "end": 2.734
-    },
-    {
-        "word": "it",
-        "start": 2.794,
-        "end": 2.854
+        "start": 2.534,
+        "end": 2.774
     },
     {
         "word": "profound",
-        "start": 3.095,
-        "end": 3.575
+        "start": 2.834,
+        "end": 3.354
     },
     {
         "word": "changes",
-        "start": 3.635,
-        "end": 3.996
+        "start": 3.434,
+        "end": 3.895
     },
     {
         "word": "to",
-        "start": 4.036,
-        "end": 4.136
+        "start": 3.995,
+        "end": 4.095
     },
     {
         "word": "everyday",
-        "start": 4.216,
-        "end": 4.556
+        "start": 4.235,
+        "end": 4.696
     },
     {
         "word": "American",
-        "start": 4.576,
-        "end": 4.977
+        "start": 4.716,
+        "end": 5.276
     },
     {
         "word": "life.",
-        "start": 5.017,
-        "end": 5.237
+        "start": 5.336,
+        "end": 5.577
     },
     {
         "word": "Where",
-        "start": 5.738,
-        "end": 5.918
+        "start": 6.197,
+        "end": 6.397
     },
     {
         "word": "once",
-        "start": 6.018,
-        "end": 6.178
+        "start": 6.518,
+        "end": 6.678
     },
     {
         "word": "products",
-        "start": 6.238,
-        "end": 6.559
+        "start": 6.758,
+        "end": 7.158
     },
     {
         "word": "were",
-        "start": 6.599,
-        "end": 6.719
+        "start": 7.198,
+        "end": 7.338
     },
     {
         "word": "made",
-        "start": 6.759,
-        "end": 6.939
+        "start": 7.378,
+        "end": 7.579
     },
     {
         "word": "by",
-        "start": 6.999,
-        "end": 7.139
+        "start": 7.619,
+        "end": 7.759
     },
     {
         "word": "hand,",
-        "start": 7.179,
-        "end": 7.46
+        "start": 7.819,
+        "end": 8.159
     },
     {
         "word": "machines",
-        "start": 7.78,
-        "end": 8.2
+        "start": 8.64,
+        "end": 9.12
     },
     {
         "word": "became",
-        "start": 8.26,
-        "end": 8.561
+        "start": 9.2,
+        "end": 9.541
     },
     {
         "word": "the",
-        "start": 8.601,
-        "end": 8.681
+        "start": 9.561,
+        "end": 9.641
     },
     {
-        "word": "main",
-        "start": 8.761,
-        "end": 8.981
+        "word": "primary",
+        "start": 9.721,
+        "end": 10.241
     },
     {
         "word": "means",
-        "start": 9.021,
-        "end": 9.262
+        "start": 10.301,
+        "end": 10.542
     },
     {
         "word": "of",
-        "start": 9.302,
-        "end": 9.362
+        "start": 10.582,
+        "end": 10.642
     },
     {
         "word": "manufacturing,",
-        "start": 9.422,
-        "end": 10.163
+        "start": 10.722,
+        "end": 11.523
     },
     {
         "word": "increasing",
-        "start": 10.503,
-        "end": 11.004
+        "start": 11.943,
+        "end": 12.484
     },
     {
         "word": "production",
-        "start": 11.044,
-        "end": 11.484
+        "start": 12.544,
+        "end": 13.044
     },
     {
         "word": "exponentially.",
-        "start": 11.785,
-        "end": 12.505
+        "start": 13.164,
+        "end": 13.865
     },
     {
         "word": "The",
-        "start": 12.886,
-        "end": 13.006
+        "start": 14.406,
+        "end": 14.506
     },
     {
         "word": "new",
-        "start": 13.086,
-        "end": 13.266
+        "start": 14.546,
+        "end": 14.706
     },
     {
         "word": "transcontinental",
-        "start": 13.326,
-        "end": 14.087
+        "start": 14.786,
+        "end": 15.767
     },
     {
         "word": "railway",
-        "start": 14.147,
-        "end": 14.448
+        "start": 15.847,
+        "end": 16.187
     },
     {
         "word": "system",
-        "start": 14.508,
-        "end": 14.848
+        "start": 16.247,
+        "end": 16.608
     },
     {
         "word": "provided",
-        "start": 14.968,
-        "end": 15.369
+        "start": 16.728,
+        "end": 17.168
     },
     {
         "word": "a",
-        "start": 15.409,
-        "end": 15.429
+        "start": 17.208,
+        "end": 17.248
     },
     {
         "word": "way",
-        "start": 15.489,
-        "end": 15.649
+        "start": 17.288,
+        "end": 17.469
     },
     {
         "word": "to",
-        "start": 15.669,
-        "end": 15.769
+        "start": 17.529,
+        "end": 17.629
     },
     {
         "word": "transport",
-        "start": 15.829,
-        "end": 16.31
+        "start": 17.709,
+        "end": 18.289
     },
     {
         "word": "goods",
-        "start": 16.35,
-        "end": 16.59
+        "start": 18.329,
+        "end": 18.55
     },
     {
         "word": "across",
-        "start": 16.63,
-        "end": 16.93
+        "start": 18.61,
+        "end": 18.91
     },
     {
         "word": "the",
-        "start": 16.95,
-        "end": 17.011
+        "start": 18.95,
+        "end": 19.03
     },
     {
-        "word": "county,",
-        "start": 17.051,
-        "end": 17.351
+        "word": "country,",
+        "start": 19.07,
+        "end": 19.551
     },
     {
         "word": "opening",
-        "start": 17.751,
-        "end": 18.012
+        "start": 20.051,
+        "end": 20.372
     },
     {
         "word": "up",
-        "start": 18.072,
-        "end": 18.152
+        "start": 20.452,
+        "end": 20.552
     },
     {
         "word": "new",
-        "start": 18.232,
-        "end": 18.352
+        "start": 20.672,
+        "end": 20.812
     },
     {
         "word": "markets.",
-        "start": 18.392,
-        "end": 18.793
+        "start": 20.872,
+        "end": 21.312
     },
     {
         "word": "Inventions",
-        "start": 19.273,
-        "end": 19.853
+        "start": 21.973,
+        "end": 22.514
     },
     {
         "word": "brought",
-        "start": 19.913,
-        "end": 20.173
+        "start": 22.594,
+        "end": 22.854
     },
     {
         "word": "new",
-        "start": 20.273,
-        "end": 20.433
+        "start": 22.914,
+        "end": 23.054
     },
     {
         "word": "products",
-        "start": 20.493,
-        "end": 20.874
+        "start": 23.114,
+        "end": 23.555
     },
     {
-        "word": "like",
-        "start": 20.934,
-        "end": 21.114
+        "word": "such",
+        "start": 23.595,
+        "end": 23.775
+    },
+    {
+        "word": "as",
+        "start": 23.835,
+        "end": 23.915
     },
     {
         "word": "the",
-        "start": 21.154,
-        "end": 21.373
+        "start": 23.955,
+        "end": 24.056
     },
     {
-        "word": "typewriter",
-        "start": 21.504,
-        "end": 22.771
-    },
-    {
-        "word": "1867,",
-        "start": 22.815,
-        "end": 23.558
+        "word": "typewriter,",
+        "start": 24.096,
+        "end": 24.696
     },
     {
         "word": "barbed",
-        "start": 23.601,
-        "end": 24.126
+        "start": 24.937,
+        "end": 25.237
     },
     {
-        "word": "wire",
-        "start": 24.213,
-        "end": 24.868
-    },
-    {
-        "word": "1874,",
-        "start": 25.000,
-        "end": 25.524
+        "word": "wire,",
+        "start": 25.277,
+        "end": 25.637
     },
     {
         "word": "the",
-        "start": 25.567,
-        "end": 25.699
+        "start": 25.978,
+        "end": 26.078
     },
     {
-        "word": "telephone",
-        "start": 26.354,
-        "end": 26.968
-    },
-    {
-        "word": "1876,",
-        "start": 27.055,
-        "end": 27.667
+        "word": "telephone,",
+        "start": 26.118,
+        "end": 26.739
     },
     {
         "word": "the",
-        "start": 27.711,
-        "end": 28.322
+        "start": 27.059,
+        "end": 27.159
     },
     {
         "word": "phonograph",
-        "start": 28.410,
-        "end": 29.109
+        "start": 27.219,
+        "end": 27.86
+    },
+    {
+        "word": "(an",
+        "start": 28.321,
+        "end": 28.421
     },
     {
         "word": "early",
-        "start": 29.327,
-        "end": 29.808
+        "start": 28.541,
+        "end": 28.821
     },
     {
         "word": "form",
-        "start": 29.895,
-        "end": 30.376
+        "start": 28.901,
+        "end": 29.242
     },
     {
         "word": "of",
-        "start": 30.420,
-        "end": 30.507
+        "start": 29.282,
+        "end": 29.362
+    },
+    {
+        "word": "the",
+        "start": 29.382,
+        "end": 29.482
     },
     {
         "word": "record",
-        "start": 30.551,
-        "end": 31.075
+        "start": 29.522,
+        "end": 29.822
     },
     {
-        "word": "player",
-        "start": 31.119,
-        "end": 31.381
-    },
-    {
-        "word": "1877,",
-        "start": 31.468,
-        "end": 31.905
+        "word": "player),",
+        "start": 29.842,
+        "end": 30.203
     },
     {
         "word": "the",
-        "start": 32.036,
-        "end": 32.255
+        "start": 30.583,
+        "end": 30.683
     },
     {
         "word": "electric",
-        "start": 32.298,
-        "end": 33.172
+        "start": 30.763,
+        "end": 31.144
     },
     {
         "word": "light",
-        "start": 33.216,
-        "end": 33.480
-    },
-    {
-        "word": "1879,",
-        "start": 33.524,
-        "end": 33.830
+        "start": 31.184,
+        "end": 31.444
     },
     {
         "word": "and",
-        "start": 33.874,
-        "end": 34.000
+        "start": 31.745,
+        "end": 31.845
     },
     {
         "word": "the",
-        "start": 34.538,
-        "end": 34.638
+        "start": 31.885,
+        "end": 31.965
     },
     {
-        "word": "petrol",
-        "start": 34.678,
-        "end": 34.999
+        "word": "gasoline-powered",
+        "start": 32.005,
+        "end": 33.026
     },
     {
-        "word": "engine",
-        "start": 35.039,
-        "end": 35.319
-    },
-    {
-        "word": "car",
-        "start": 35.359,
-        "end": 35.599
-    },
-    {
-        "word": "1885",
-        "start": 36.4,
-        "end": 37.041
+        "word": "automobile,",
+        "start": 33.166,
+        "end": 33.787
     },
     {
         "word": "along",
-        "start": 37.381,
-        "end": 37.742
+        "start": 34.227,
+        "end": 34.468
     },
     {
         "word": "with",
-        "start": 37.802,
-        "end": 37.962
+        "start": 34.488,
+        "end": 34.628
     },
     {
         "word": "new",
-        "start": 38.122,
-        "end": 38.262
+        "start": 34.748,
+        "end": 34.928
     },
     {
         "word": "businesses",
-        "start": 38.302,
-        "end": 38.783
+        "start": 35.008,
+        "end": 35.589
     },
     {
         "word": "to",
-        "start": 38.803,
-        "end": 38.883
+        "start": 35.689,
+        "end": 35.809
     },
     {
         "word": "manufacture",
-        "start": 38.923,
-        "end": 39.504
+        "start": 35.889,
+        "end": 36.55
     },
     {
         "word": "them.",
-        "start": 39.544,
-        "end": 39.704
+        "start": 36.57,
+        "end": 36.71
     },
     {
         "word": "Production",
-        "start": 40.144,
-        "end": 40.585
+        "start": 37.391,
+        "end": 37.851
     },
     {
         "word": "was",
-        "start": 40.625,
-        "end": 40.725
+        "start": 37.891,
+        "end": 37.991
     },
     {
         "word": "sped",
-        "start": 40.765,
-        "end": 40.985
+        "start": 38.071,
+        "end": 38.312
     },
     {
         "word": "up",
-        "start": 41.045,
-        "end": 41.105
+        "start": 38.352,
+        "end": 38.452
     },
     {
-        "word": "with",
-        "start": 41.165,
-        "end": 41.306
+        "word": "through",
+        "start": 38.492,
+        "end": 38.672
     },
     {
         "word": "the",
-        "start": 41.346,
-        "end": 41.426
+        "start": 38.712,
+        "end": 38.772
     },
     {
         "word": "use",
-        "start": 41.526,
-        "end": 41.666
+        "start": 38.872,
+        "end": 38.992
     },
     {
         "word": "of",
-        "start": 41.686,
-        "end": 41.746
+        "start": 39.032,
+        "end": 39.072
     },
     {
-        "word": "machines",
-        "start": 41.826,
-        "end": 42.227
+        "word": "machines,",
+        "start": 39.132,
+        "end": 39.612
     },
     {
         "word": "resulting",
-        "start": 42.387,
-        "end": 42.787
+        "start": 40.072,
+        "end": 40.533
     },
     {
         "word": "in",
-        "start": 42.807,
-        "end": 42.887
+        "start": 40.593,
+        "end": 40.693
     },
     {
         "word": "thousands",
-        "start": 42.967,
-        "end": 43.348
+        "start": 40.753,
+        "end": 41.193
     },
     {
         "word": "of",
-        "start": 43.388,
-        "end": 43.448
+        "start": 41.233,
+        "end": 41.293
     },
     {
         "word": "new",
-        "start": 43.508,
-        "end": 43.648
-    },
-    {
-        "word": "jobs",
-        "start": 43.688,
-        "end": 43.989
-    },
-    {
-        "word": "each",
-        "start": 44.229,
-        "end": 44.369
-    },
-    {
-        "word": "performing",
-        "start": 44.449,
-        "end": 44.89
-    },
-    {
-        "word": "a",
-        "start": 44.93,
-        "end": 44.97
-    },
-    {
-        "word": "specific",
-        "start": 45.03,
-        "end": 45.51
-    },
-    {
-        "word": "task",
-        "start": 45.55,
-        "end": 45.851
-    },
-    {
-        "word": "in",
-        "start": 45.931,
-        "end": 46.011
-    },
-    {
-        "word": "the",
-        "start": 46.031,
-        "end": 46.111
-    },
-    {
-        "word": "production",
-        "start": 46.151,
-        "end": 46.591
-    },
-    {
-        "word": "process,",
-        "start": 46.631,
-        "end": 47.132
-    },
-    {
-        "word": "a",
-        "start": 47.452,
-        "end": 47.492
-    },
-    {
-        "word": "concept",
-        "start": 47.552,
-        "end": 47.953
-    },
-    {
-        "word": "called",
-        "start": 48.013,
-        "end": 48.293
-    },
-    {
-        "word": "division",
-        "start": 48.614,
-        "end": 48.994
-    },
-    {
-        "word": "of",
-        "start": 49.014,
-        "end": 49.074
-    },
-    {
-        "word": "labor.",
-        "start": 49.134,
-        "end": 49.455
-    },
-    {
-        "word": "Investors",
-        "start": 49.855,
-        "end": 50.376
-    },
-    {
-        "word": "and",
-        "start": 50.436,
-        "end": 50.516
-    },
-    {
-        "word": "bankers",
-        "start": 50.556,
-        "end": 50.936
-    },
-    {
-        "word": "pumped",
-        "start": 51.016,
-        "end": 51.277
-    },
-    {
-        "word": "large",
-        "start": 51.357,
-        "end": 51.617
-    },
-    {
-        "word": "amounts",
-        "start": 51.657,
-        "end": 51.917
-    },
-    {
-        "word": "of",
-        "start": 51.957,
-        "end": 52.017
-    },
-    {
-        "word": "money",
-        "start": 52.097,
-        "end": 52.298
-    },
-    {
-        "word": "into",
-        "start": 52.378,
-        "end": 52.538
-    },
-    {
-        "word": "the",
-        "start": 52.578,
-        "end": 52.658
-    },
-    {
-        "word": "American",
-        "start": 52.718,
-        "end": 53.119
-    },
-    {
-        "word": "economy",
-        "start": 53.159,
-        "end": 53.599
-    },
-    {
-        "word": "and",
-        "start": 53.959,
-        "end": 54.04
-    },
-    {
-        "word": "the",
-        "start": 54.08,
-        "end": 54.16
-    },
-    {
-        "word": "value",
-        "start": 54.22,
-        "end": 54.58
-    },
-    {
-        "word": "of",
-        "start": 54.62,
-        "end": 54.68
-    },
-    {
-        "word": "American",
-        "start": 54.74,
-        "end": 55.161
-    },
-    {
-        "word": "goods",
-        "start": 55.221,
-        "end": 55.461
-    },
-    {
-        "word": "rose.",
-        "start": 55.561,
-        "end": 55.882
-    },
-    {
-        "word": "America's",
-        "start": 56.522,
-        "end": 57.003
-    },
-    {
-        "word": "richness",
-        "start": 57.083,
-        "end": 57.483
-    },
-    {
-        "word": "in",
-        "start": 57.543,
-        "end": 57.643
-    },
-    {
-        "word": "natural",
-        "start": 57.703,
-        "end": 58.063
-    },
-    {
-        "word": "resources",
-        "start": 58.123,
-        "end": 58.664
-    },
-    {
-        "word": "played",
-        "start": 58.764,
-        "end": 59.004
-    },
-    {
-        "word": "a",
-        "start": 59.084,
-        "end": 59.124
-    },
-    {
-        "word": "key",
-        "start": 59.204,
-        "end": 59.464
-    },
-    {
-        "word": "role",
-        "start": 59.504,
-        "end": 59.724
-    },
-    {
-        "word": "in",
-        "start": 59.804,
-        "end": 59.904
-    },
-    {
-        "word": "the",
-        "start": 59.925,
-        "end": 60.025
-    },
-    {
-        "word": "rise",
-        "start": 60.105,
-        "end": 60.405
-    },
-    {
-        "word": "of",
-        "start": 60.445,
-        "end": 60.505
-    },
-    {
-        "word": "big",
-        "start": 60.545,
-        "end": 60.725
-    },
-    {
-        "word": "business",
-        "start": 60.765,
-        "end": 61.105
-    },
-    {
-        "word": "during",
-        "start": 61.125,
-        "end": 61.365
-    },
-    {
-        "word": "that",
-        "start": 61.406,
-        "end": 61.566
-    },
-    {
-        "word": "time,",
-        "start": 61.606,
-        "end": 61.866
-    },
-    {
-        "word": "our",
-        "start": 62.266,
-        "end": 62.406
-    },
-    {
-        "word": "water-powered",
-        "start": 62.486,
-        "end": 63.167
-    },
-    {
-        "word": "industrial",
-        "start": 63.207,
-        "end": 63.707
-    },
-    {
-        "word": "machines.",
-        "start": 63.747,
-        "end": 64.207
-    },
-    {
-        "word": "Our",
-        "start": 64.588,
-        "end": 64.688
-    },
-    {
-        "word": "forests",
-        "start": 64.748,
-        "end": 65.088
-    },
-    {
-        "word": "provided",
-        "start": 65.128,
-        "end": 65.508
-    },
-    {
-        "word": "lumber,",
-        "start": 65.588,
-        "end": 65.949
-    },
-    {
-        "word": "coal,",
-        "start": 66.249,
-        "end": 66.569
-    },
-    {
-        "word": "and",
-        "start": 66.649,
-        "end": 66.749
-    },
-    {
-        "word": "iron",
-        "start": 66.909,
-        "end": 67.089
-    },
-    {
-        "word": "ore",
-        "start": 67.189,
-        "end": 67.33
-    },
-    {
-        "word": "were",
-        "start": 67.39,
-        "end": 67.53
-    },
-    {
-        "word": "mined",
-        "start": 67.57,
-        "end": 67.79
-    },
-    {
-        "word": "from",
-        "start": 67.81,
-        "end": 67.93
-    },
-    {
-        "word": "the",
-        "start": 67.95,
-        "end": 68.03
-    },
-    {
-        "word": "ground.",
-        "start": 68.05,
-        "end": 68.39
-    },
-    {
-        "word": "America's",
-        "start": 68.69,
-        "end": 69.131
-    },
-    {
-        "word": "population",
-        "start": 69.171,
-        "end": 69.771
-    },
-    {
-        "word": "grew",
-        "start": 69.811,
-        "end": 69.991
-    },
-    {
-        "word": "as",
-        "start": 70.051,
-        "end": 70.131
-    },
-    {
-        "word": "well",
-        "start": 70.171,
-        "end": 70.392
-    },
-    {
-        "word": "as",
-        "start": 70.612,
-        "end": 70.692
-    },
-    {
-        "word": "immigrants",
-        "start": 70.812,
-        "end": 71.212
-    },
-    {
-        "word": "entered",
-        "start": 71.272,
-        "end": 71.512
-    },
-    {
-        "word": "the",
-        "start": 71.532,
-        "end": 71.612
-    },
-    {
-        "word": "country",
-        "start": 71.652,
-        "end": 72.013
-    },
-    {
-        "word": "seeking",
-        "start": 72.293,
-        "end": 72.613
-    },
-    {
-        "word": "more",
-        "start": 72.673,
-        "end": 72.873
-    },
-    {
-        "word": "opportunity",
-        "start": 72.913,
-        "end": 73.554
-    },
-    {
-        "word": "and",
-        "start": 73.814,
-        "end": 73.974
-    },
-    {
-        "word": "a",
-        "start": 74.034,
-        "end": 74.074
-    },
-    {
-        "word": "better",
-        "start": 74.134,
-        "end": 74.354
-    },
-    {
-        "word": "way",
-        "start": 74.374,
-        "end": 74.494
-    },
-    {
-        "word": "of",
-        "start": 74.534,
-        "end": 74.574
-    },
-    {
-        "word": "life,",
-        "start": 74.635,
-        "end": 74.855
-    },
-    {
-        "word": "causing",
-        "start": 75.195,
-        "end": 75.575
-    },
-    {
-        "word": "America's",
-        "start": 75.635,
-        "end": 76.055
-    },
-    {
-        "word": "population",
-        "start": 76.096,
-        "end": 76.696
-    },
-    {
-        "word": "to",
-        "start": 76.876,
-        "end": 77.036
-    },
-    {
-        "word": "more",
-        "start": 77.136,
-        "end": 77.396
-    },
-    {
-        "word": "than",
-        "start": 77.476,
-        "end": 77.637
-    },
-    {
-        "word": "double.",
-        "start": 77.697,
-        "end": 77.977
-    },
-    {
-        "word": "booming",
-        "start": 78.397,
-        "end": 78.717
-    },
-    {
-        "word": "business",
-        "start": 78.757,
-        "end": 79.137
-    },
-    {
-        "word": "meant",
-        "start": 79.397,
-        "end": 79.577
-    },
-    {
-        "word": "an",
-        "start": 79.617,
-        "end": 79.677
-    },
-    {
-        "word": "increase",
-        "start": 79.737,
-        "end": 80.097
-    },
-    {
-        "word": "in",
-        "start": 80.137,
-        "end": 80.217
-    },
-    {
-        "word": "investments",
-        "start": 80.257,
-        "end": 80.718
-    },
-    {
-        "word": "in",
-        "start": 80.778,
-        "end": 80.858
-    },
-    {
-        "word": "corporate",
-        "start": 80.918,
-        "end": 81.278
-    },
-    {
-        "word": "stocks",
-        "start": 81.298,
-        "end": 81.598
-    },
-    {
-        "word": "and",
-        "start": 81.698,
-        "end": 81.798
-    },
-    {
-        "word": "bonds,",
-        "start": 81.838,
-        "end": 82.158
-    },
-    {
-        "word": "providing",
-        "start": 82.398,
-        "end": 82.818
-    },
-    {
-        "word": "companies",
-        "start": 82.878,
-        "end": 83.258
-    },
-    {
-        "word": "with",
-        "start": 83.318,
-        "end": 83.438
-    },
-    {
-        "word": "the",
-        "start": 83.478,
-        "end": 83.558
-    },
-    {
-        "word": "capital",
-        "start": 83.618,
-        "end": 83.998
-    },
-    {
-        "word": "they",
-        "start": 84.018,
-        "end": 84.178
-    },
-    {
-        "word": "needed",
-        "start": 84.238,
-        "end": 84.519
-    },
-    {
-        "word": "to",
-        "start": 84.639,
-        "end": 84.759
-    },
-    {
-        "word": "expand",
-        "start": 84.819,
-        "end": 85.139
-    },
-    {
-        "word": "operations.",
-        "start": 85.199,
-        "end": 85.819
-    },
-    {
-        "word": "Banks",
-        "start": 86.179,
-        "end": 86.459
-    },
-    {
-        "word": "sprung",
-        "start": 86.519,
-        "end": 86.799
-    },
-    {
-        "word": "up",
-        "start": 86.859,
-        "end": 86.939
-    },
-    {
-        "word": "throughout",
-        "start": 86.979,
-        "end": 87.359
-    },
-    {
-        "word": "the",
-        "start": 87.419,
-        "end": 87.499
-    },
-    {
-        "word": "country",
-        "start": 87.539,
-        "end": 87.899
-    },
-    {
-        "word": "and",
-        "start": 88.099,
-        "end": 88.179
-    },
-    {
-        "word": "made",
-        "start": 88.219,
-        "end": 88.379
-    },
-    {
-        "word": "loans",
-        "start": 88.439,
-        "end": 88.68
-    },
-    {
-        "word": "to",
-        "start": 88.74,
-        "end": 88.84
-    },
-    {
-        "word": "businesses.",
-        "start": 88.86,
-        "end": 89.42
-    },
-    {
-        "word": "American",
-        "start": 89.82,
-        "end": 90.26
-    },
-    {
-        "word": "cities",
-        "start": 90.3,
-        "end": 90.58
-    },
-    {
-        "word": "grew",
-        "start": 90.64,
-        "end": 90.86
-    },
-    {
-        "word": "large",
-        "start": 90.94,
-        "end": 91.24
-    },
-    {
-        "word": "as",
-        "start": 91.3,
-        "end": 91.36
-    },
-    {
-        "word": "people",
-        "start": 91.42,
-        "end": 91.68
-    },
-    {
-        "word": "flocked",
-        "start": 91.78,
-        "end": 92.06
-    },
-    {
-        "word": "there",
-        "start": 92.1,
-        "end": 92.26
-    },
-    {
-        "word": "in",
-        "start": 92.28,
-        "end": 92.36
-    },
-    {
-        "word": "search",
-        "start": 92.4,
-        "end": 92.62
-    },
-    {
-        "word": "of",
-        "start": 92.64,
-        "end": 92.7
-    },
-    {
-        "word": "income",
-        "start": 92.821,
-        "end": 93.121
-    },
-    {
-        "word": "and",
-        "start": 93.141,
-        "end": 93.241
-    },
-    {
-        "word": "opportunity.",
-        "start": 93.281,
-        "end": 93.901
-    },
-    {
-        "word": "While",
-        "start": 94.221,
-        "end": 94.441
-    },
-    {
-        "word": "some",
-        "start": 94.521,
-        "end": 94.681
-    },
-    {
-        "word": "in",
-        "start": 94.701,
-        "end": 94.781
-    },
-    {
-        "word": "the",
-        "start": 94.821,
-        "end": 94.901
-    },
-    {
-        "word": "cities",
-        "start": 94.941,
-        "end": 95.241
-    },
-    {
-        "word": "lived",
-        "start": 95.401,
-        "end": 95.621
-    },
-    {
-        "word": "in",
-        "start": 95.661,
-        "end": 95.741
-    },
-    {
-        "word": "great",
-        "start": 95.781,
-        "end": 96.001
-    },
-    {
-        "word": "luxury",
-        "start": 96.101,
-        "end": 96.561
-    },
-    {
-        "word": "and",
-        "start": 96.821,
-        "end": 96.942
-    },
-    {
-        "word": "many",
-        "start": 97.022,
-        "end": 97.222
-    },
-    {
-        "word": "people",
-        "start": 97.282,
-        "end": 97.542
-    },
-    {
-        "word": "benefited",
-        "start": 97.602,
-        "end": 98.062
-    },
-    {
-        "word": "from",
-        "start": 98.122,
-        "end": 98.262
-    },
-    {
-        "word": "electricity",
-        "start": 98.322,
-        "end": 98.902
-    },
-    {
-        "word": "and",
-        "start": 99.022,
-        "end": 99.102
-    },
-    {
-        "word": "running",
-        "start": 99.182,
-        "end": 99.422
-    },
-    {
-        "word": "water,",
-        "start": 99.462,
-        "end": 99.762
-    },
-    {
-        "word": "there",
-        "start": 100.002,
-        "end": 100.142
-    },
-    {
-        "word": "was",
-        "start": 100.162,
-        "end": 100.262
-    },
-    {
-        "word": "increasing",
-        "start": 100.342,
-        "end": 100.882
-    },
-    {
-        "word": "poverty",
-        "start": 100.942,
-        "end": 101.323
-    },
-    {
-        "word": "among",
-        "start": 101.443,
-        "end": 101.663
-    },
-    {
-        "word": "most",
-        "start": 101.703,
-        "end": 101.903
-    },
-    {
-        "word": "workers,",
-        "start": 101.963,
-        "end": 102.363
-    },
-    {
-        "word": "who",
-        "start": 102.643,
-        "end": 102.743
-    },
-    {
-        "word": "worked",
-        "start": 102.783,
-        "end": 102.983
-    },
-    {
-        "word": "extremely",
-        "start": 103.083,
-        "end": 103.663
-    },
-    {
-        "word": "long",
-        "start": 103.703,
-        "end": 103.883
-    },
-    {
-        "word": "hours",
-        "start": 103.903,
-        "end": 104.223
-    },
-    {
-        "word": "in",
-        "start": 104.423,
-        "end": 104.483
-    },
-    {
-        "word": "sometimes",
-        "start": 104.563,
-        "end": 105.023
-    },
-    {
-        "word": "unhealthy",
-        "start": 105.123,
-        "end": 105.604
-    },
-    {
-        "word": "or",
-        "start": 105.724,
-        "end": 105.804
-    },
-    {
-        "word": "unsafe",
-        "start": 105.904,
-        "end": 106.264
-    },
-    {
-        "word": "conditions.",
-        "start": 106.304,
-        "end": 106.824
-    },
-    {
-        "word": "The",
-        "start": 107.511,
-        "end": 107.611
-    },
-    {
-        "word": "poor",
-        "start": 107.671,
-        "end": 107.951
-    },
-    {
-        "word": "lived",
-        "start": 108.011,
-        "end": 108.231
-    },
-    {
-        "word": "crowded",
-        "start": 108.311,
-        "end": 108.652
-    },
-    {
-        "word": "together",
-        "start": 108.672,
-        "end": 109.052
-    },
-    {
-        "word": "in",
-        "start": 109.232,
-        "end": 109.312
-    },
-    {
-        "word": "slums",
-        "start": 109.412,
-        "end": 109.812
-    },
-    {
-        "word": "where",
-        "start": 110.032,
-        "end": 110.252
-    },
-    {
-        "word": "overwork,",
-        "start": 110.392,
-        "end": 110.953
-    },
-    {
-        "word": "poor",
-        "start": 111.093,
-        "end": 111.293
-    },
-    {
-        "word": "sanitation,",
-        "start": 111.333,
-        "end": 111.973
-    },
-    {
-        "word": "and",
-        "start": 112.033,
-        "end": 112.133
-    },
-    {
-        "word": "unhealthy",
-        "start": 112.293,
-        "end": 112.734
-    },
-    {
-        "word": "diet",
-        "start": 112.794,
-        "end": 113.114
-    },
-    {
-        "word": "made",
-        "start": 113.314,
-        "end": 113.514
-    },
-    {
-        "word": "disease",
-        "start": 113.554,
-        "end": 113.974
-    },
-    {
-        "word": "rampant.",
-        "start": 114.034,
-        "end": 114.454
-    },
-    {
-        "word": "Additionally,",
-        "start": 115.055,
-        "end": 115.655
-    },
-    {
-        "word": "the",
-        "start": 115.915,
-        "end": 116.015
-    },
-    {
-        "word": "massive",
-        "start": 116.135,
-        "end": 116.515
-    },
-    {
-        "word": "population",
-        "start": 116.555,
-        "end": 117.156
-    },
-    {
-        "word": "increase",
-        "start": 117.236,
-        "end": 117.636
-    },
-    {
-        "word": "brought",
-        "start": 117.816,
-        "end": 118.016
-    },
-    {
-        "word": "about",
-        "start": 118.056,
-        "end": 118.236
-    },
-    {
-        "word": "intense",
-        "start": 118.296,
-        "end": 118.716
-    },
-    {
-        "word": "competition",
-        "start": 118.756,
-        "end": 119.337
-    },
-    {
-        "word": "for",
-        "start": 119.377,
-        "end": 119.497
+        "start": 41.353,
+        "end": 41.473
     },
     {
         "word": "jobs,",
-        "start": 119.557,
-        "end": 119.917
+        "start": 41.513,
+        "end": 41.893
     },
     {
-        "word": "eventually",
-        "start": 120.157,
-        "end": 120.677
+        "word": "each",
+        "start": 42.394,
+        "end": 42.554
     },
     {
-        "word": "leading",
-        "start": 120.737,
-        "end": 121.017
-    },
-    {
-        "word": "to",
-        "start": 121.057,
-        "end": 121.138
-    },
-    {
-        "word": "high",
-        "start": 121.178,
-        "end": 121.378
-    },
-    {
-        "word": "unemployment.",
-        "start": 121.418,
-        "end": 122.038
-    },
-    {
-        "word": "Depressions",
-        "start": 122.398,
-        "end": 122.958
-    },
-    {
-        "word": "further",
-        "start": 123.178,
-        "end": 123.519
-    },
-    {
-        "word": "slowed",
-        "start": 123.559,
-        "end": 123.859
-    },
-    {
-        "word": "down",
-        "start": 123.879,
-        "end": 124.079
-    },
-    {
-        "word": "the",
-        "start": 124.119,
-        "end": 124.219
-    },
-    {
-        "word": "economy",
-        "start": 124.259,
-        "end": 124.699
-    },
-    {
-        "word": "in",
-        "start": 124.859,
-        "end": 124.899
-    },
-    {
-        "word": "1873,",
-        "start": 124.919,
-        "end": 125.099
-    },
-    {
-        "word": "1884,",
-        "start": 126.7,
-        "end": 127.28
-    },
-    {
-        "word": "1893,",
-        "start": 127.62,
-        "end": 128.481
-    },
-    {
-        "word": "and",
-        "start": 128.721,
-        "end": 128.821
-    },
-    {
-        "word": "1907.",
-        "start": 129.021,
-        "end": 130.041
-    },
-    {
-        "word": "Meanwhile,",
-        "start": 130.381,
-        "end": 130.802
-    },
-    {
-        "word": "people",
-        "start": 130.942,
-        "end": 131.182
-    },
-    {
-        "word": "in",
-        "start": 131.222,
-        "end": 131.282
-    },
-    {
-        "word": "the",
-        "start": 131.322,
-        "end": 131.402
-    },
-    {
-        "word": "South",
-        "start": 131.442,
-        "end": 131.642
-    },
-    {
-        "word": "were",
-        "start": 131.662,
-        "end": 131.802
-    },
-    {
-        "word": "struggling.",
-        "start": 131.822,
-        "end": 132.242
-    },
-    {
-        "word": "They",
-        "start": 132.442,
-        "end": 132.582
-    },
-    {
-        "word": "lagged",
-        "start": 132.642,
-        "end": 132.922
-    },
-    {
-        "word": "behind",
-        "start": 132.962,
-        "end": 133.303
-    },
-    {
-        "word": "economically",
-        "start": 133.403,
-        "end": 133.983
-    },
-    {
-        "word": "and",
-        "start": 134.203,
-        "end": 134.283
-    },
-    {
-        "word": "were",
-        "start": 134.323,
-        "end": 134.443
-    },
-    {
-        "word": "faced",
-        "start": 134.483,
-        "end": 134.763
-    },
-    {
-        "word": "with",
-        "start": 134.803,
-        "end": 134.943
-    },
-    {
-        "word": "trying",
-        "start": 135.043,
-        "end": 135.343
-    },
-    {
-        "word": "to",
-        "start": 135.383,
-        "end": 135.463
-    },
-    {
-        "word": "rebuild",
-        "start": 135.523,
-        "end": 135.904
-    },
-    {
-        "word": "their",
-        "start": 135.944,
-        "end": 136.104
-    },
-    {
-        "word": "war-torn",
-        "start": 136.144,
-        "end": 136.644
-    },
-    {
-        "word": "society.",
-        "start": 136.704,
-        "end": 137.244
-    },
-    {
-        "word": "The",
-        "start": 137.564,
-        "end": 137.684
-    },
-    {
-        "word": "South",
-        "start": 137.764,
-        "end": 138.064
-    },
-    {
-        "word": "remained",
-        "start": 138.224,
-        "end": 138.544
-    },
-    {
-        "word": "primarily",
-        "start": 138.645,
-        "end": 139.125
-    },
-    {
-        "word": "agricultural.",
-        "start": 139.225,
-        "end": 139.885
-    },
-    {
-        "word": "But",
-        "start": 140.225,
-        "end": 140.325
-    },
-    {
-        "word": "though",
-        "start": 140.365,
-        "end": 140.525
-    },
-    {
-        "word": "mechanization",
-        "start": 140.585,
-        "end": 141.326
-    },
-    {
-        "word": "allowed",
-        "start": 141.446,
-        "end": 141.746
-    },
-    {
-        "word": "farmers",
-        "start": 141.806,
-        "end": 142.146
-    },
-    {
-        "word": "to",
-        "start": 142.186,
-        "end": 142.266
-    },
-    {
-        "word": "increase",
-        "start": 142.326,
-        "end": 142.666
-    },
-    {
-        "word": "their",
-        "start": 142.706,
-        "end": 142.866
-    },
-    {
-        "word": "yields,",
-        "start": 142.906,
-        "end": 143.186
-    },
-    {
-        "word": "their",
-        "start": 143.406,
-        "end": 143.606
-    },
-    {
-        "word": "costs",
-        "start": 143.666,
-        "end": 144.087
-    },
-    {
-        "word": "rose",
-        "start": 144.187,
-        "end": 144.427
-    },
-    {
-        "word": "too,",
-        "start": 144.467,
-        "end": 144.687
-    },
-    {
-        "word": "as",
-        "start": 145.007,
-        "end": 145.087
-    },
-    {
-        "word": "middlemen",
-        "start": 145.207,
-        "end": 145.607
-    },
-    {
-        "word": "like",
-        "start": 145.687,
-        "end": 145.887
-    },
-    {
-        "word": "Railway",
-        "start": 145.967,
-        "end": 146.347
-    },
-    {
-        "word": "and",
-        "start": 146.467,
-        "end": 146.567
-    },
-    {
-        "word": "mill",
-        "start": 146.627,
-        "end": 146.848
-    },
-    {
-        "word": "owners",
-        "start": 146.928,
-        "end": 147.188
-    },
-    {
-        "word": "took",
-        "start": 147.448,
-        "end": 147.628
+        "word": "performing",
+        "start": 42.614,
+        "end": 43.094
     },
     {
         "word": "a",
-        "start": 147.668,
-        "end": 147.688
+        "start": 43.134,
+        "end": 43.194
+    },
+    {
+        "word": "specific",
+        "start": 43.254,
+        "end": 43.694
+    },
+    {
+        "word": "task",
+        "start": 43.734,
+        "end": 44.114
+    },
+    {
+        "word": "in",
+        "start": 44.175,
+        "end": 44.235
+    },
+    {
+        "word": "the",
+        "start": 44.255,
+        "end": 44.335
+    },
+    {
+        "word": "production",
+        "start": 44.375,
+        "end": 44.795
+    },
+    {
+        "word": "process,",
+        "start": 44.815,
+        "end": 45.275
+    },
+    {
+        "word": "a",
+        "start": 45.775,
+        "end": 45.815
+    },
+    {
+        "word": "concept",
+        "start": 45.875,
+        "end": 46.396
+    },
+    {
+        "word": "called",
+        "start": 46.476,
+        "end": 46.736
+    },
+    {
+        "word": "the",
+        "start": 46.756,
+        "end": 46.836
+    },
+    {
+        "word": "division",
+        "start": 46.876,
+        "end": 47.296
+    },
+    {
+        "word": "of",
+        "start": 47.336,
+        "end": 47.396
+    },
+    {
+        "word": "labor.",
+        "start": 47.476,
+        "end": 47.816
+    },
+    {
+        "word": "Investors",
+        "start": 48.417,
+        "end": 48.977
+    },
+    {
+        "word": "and",
+        "start": 49.037,
+        "end": 49.137
+    },
+    {
+        "word": "bankers",
+        "start": 49.177,
+        "end": 49.597
+    },
+    {
+        "word": "pumped",
+        "start": 49.737,
+        "end": 50.058
     },
     {
         "word": "large",
-        "start": 147.808,
-        "end": 148.108
+        "start": 50.258,
+        "end": 50.558
     },
     {
-        "word": "share",
-        "start": 148.168,
-        "end": 148.408
+        "word": "amounts",
+        "start": 50.598,
+        "end": 50.898
     },
     {
         "word": "of",
-        "start": 148.448,
-        "end": 148.508
+        "start": 50.938,
+        "end": 50.998
     },
     {
-        "word": "what",
-        "start": 148.588,
-        "end": 148.748
+        "word": "money",
+        "start": 51.098,
+        "end": 51.338
     },
     {
-        "word": "would",
-        "start": 148.808,
-        "end": 148.988
-    },
-    {
-        "word": "otherwise",
-        "start": 149.088,
-        "end": 149.509
-    },
-    {
-        "word": "have",
-        "start": 149.529,
-        "end": 149.649
-    },
-    {
-        "word": "been",
-        "start": 149.689,
-        "end": 149.849
-    },
-    {
-        "word": "profit.",
-        "start": 150.109,
-        "end": 150.569
-    },
-    {
-        "word": "Moreover,",
-        "start": 150.929,
-        "end": 151.39
+        "word": "into",
+        "start": 51.418,
+        "end": 51.578
     },
     {
         "word": "the",
-        "start": 151.59,
-        "end": 151.69
+        "start": 51.618,
+        "end": 51.718
     },
     {
-        "word": "best",
-        "start": 151.77,
-        "end": 152.03
-    },
-    {
-        "word": "land",
-        "start": 152.09,
-        "end": 152.31
-    },
-    {
-        "word": "was",
-        "start": 152.35,
-        "end": 152.471
-    },
-    {
-        "word": "farmed",
-        "start": 152.551,
-        "end": 152.851
-    },
-    {
-        "word": "by",
-        "start": 152.911,
-        "end": 153.031
-    },
-    {
-        "word": "tenant",
-        "start": 153.111,
-        "end": 153.371
-    },
-    {
-        "word": "farmers,",
-        "start": 153.411,
-        "end": 153.792
-    },
-    {
-        "word": "and",
-        "start": 154.112,
-        "end": 154.252
-    },
-    {
-        "word": "small",
-        "start": 154.452,
-        "end": 154.773
-    },
-    {
-        "word": "independent",
-        "start": 154.893,
-        "end": 155.353
-    },
-    {
-        "word": "farmers",
-        "start": 155.393,
-        "end": 155.733
-    },
-    {
-        "word": "were",
-        "start": 155.794,
-        "end": 155.934
-    },
-    {
-        "word": "primarily",
-        "start": 156.034,
-        "end": 156.514
-    },
-    {
-        "word": "poor.",
-        "start": 156.594,
-        "end": 156.915
-    },
-    {
-        "word": "Tenant",
-        "start": 157.275,
-        "end": 157.535
-    },
-    {
-        "word": "farmers",
-        "start": 157.575,
-        "end": 157.895
-    },
-    {
-        "word": "farmed",
-        "start": 157.976,
-        "end": 158.256
-    },
-    {
-        "word": "the",
-        "start": 158.296,
-        "end": 158.376
-    },
-    {
-        "word": "land",
-        "start": 158.416,
-        "end": 158.656
-    },
-    {
-        "word": "and",
-        "start": 158.816,
-        "end": 158.916
-    },
-    {
-        "word": "paid",
-        "start": 158.996,
-        "end": 159.237
-    },
-    {
-        "word": "the",
-        "start": 159.277,
-        "end": 159.357
-    },
-    {
-        "word": "landowner",
-        "start": 159.397,
-        "end": 159.897
-    },
-    {
-        "word": "in",
-        "start": 159.957,
-        "end": 160.017
-    },
-    {
-        "word": "rent",
-        "start": 160.158,
-        "end": 160.378
-    },
-    {
-        "word": "or",
-        "start": 160.578,
-        "end": 160.678
-    },
-    {
-        "word": "crops.",
-        "start": 160.738,
-        "end": 161.118
-    },
-    {
-        "word": "With",
-        "start": 161.399,
-        "end": 161.579
-    },
-    {
-        "word": "tenant",
-        "start": 161.639,
-        "end": 161.919
-    },
-    {
-        "word": "farmers",
-        "start": 161.959,
-        "end": 162.279
-    },
-    {
-        "word": "having",
-        "start": 162.34,
-        "end": 162.58
-    },
-    {
-        "word": "little",
-        "start": 162.66,
-        "end": 162.86
-    },
-    {
-        "word": "motivation",
-        "start": 162.9,
-        "end": 163.481
-    },
-    {
-        "word": "to",
-        "start": 163.541,
-        "end": 163.641
-    },
-    {
-        "word": "improve",
-        "start": 163.681,
-        "end": 164.001
-    },
-    {
-        "word": "land",
-        "start": 164.061,
-        "end": 164.221
-    },
-    {
-        "word": "that",
-        "start": 164.261,
-        "end": 164.361
-    },
-    {
-        "word": "they",
-        "start": 164.401,
-        "end": 164.522
-    },
-    {
-        "word": "did",
-        "start": 164.562,
-        "end": 164.702
-    },
-    {
-        "word": "not",
-        "start": 164.782,
-        "end": 164.982
-    },
-    {
-        "word": "own,",
-        "start": 165.142,
-        "end": 165.302
-    },
-    {
-        "word": "and",
-        "start": 165.603,
-        "end": 165.703
-    },
-    {
-        "word": "landowners",
-        "start": 165.783,
-        "end": 166.323
-    },
-    {
-        "word": "having",
-        "start": 166.363,
-        "end": 166.623
-    },
-    {
-        "word": "little",
-        "start": 166.784,
-        "end": 167.024
-    },
-    {
-        "word": "control",
-        "start": 167.064,
-        "end": 167.444
-    },
-    {
-        "word": "over",
-        "start": 167.504,
-        "end": 167.664
-    },
-    {
-        "word": "production,",
-        "start": 167.704,
-        "end": 168.145
-    },
-    {
-        "word": "the",
-        "start": 168.425,
-        "end": 168.545
+        "word": "American",
+        "start": 51.778,
+        "end": 52.299
     },
     {
         "word": "economy",
-        "start": 168.625,
-        "end": 169.006
-    },
-    {
-        "word": "in",
-        "start": 169.046,
-        "end": 169.106
-    },
-    {
-        "word": "the",
-        "start": 169.146,
-        "end": 169.226
-    },
-    {
-        "word": "South",
-        "start": 169.266,
-        "end": 169.546
-    },
-    {
-        "word": "remained",
-        "start": 169.826,
-        "end": 170.127
-    },
-    {
-        "word": "stagnant.",
-        "start": 170.187,
-        "end": 170.687
-    },
-    {
-        "word": "The",
-        "start": 171.108,
-        "end": 171.208
-    },
-    {
-        "word": "government",
-        "start": 171.248,
-        "end": 171.608
-    },
-    {
-        "word": "at",
-        "start": 171.648,
-        "end": 171.688
-    },
-    {
-        "word": "the",
-        "start": 171.728,
-        "end": 171.828
-    },
-    {
-        "word": "time",
-        "start": 171.848,
-        "end": 172.108
-    },
-    {
-        "word": "was",
-        "start": 172.169,
-        "end": 172.289
-    },
-    {
-        "word": "characterized",
-        "start": 172.369,
-        "end": 173.009
-    },
-    {
-        "word": "by",
-        "start": 173.049,
-        "end": 173.169
-    },
-    {
-        "word": "corruption.",
-        "start": 173.229,
-        "end": 173.67
-    },
-    {
-        "word": "Political",
-        "start": 174.238,
-        "end": 174.638
-    },
-    {
-        "word": "machines",
-        "start": 174.678,
-        "end": 175.039
-    },
-    {
-        "word": "formed,",
-        "start": 175.119,
-        "end": 175.439
-    },
-    {
-        "word": "keeping",
-        "start": 175.86,
-        "end": 176.14
-    },
-    {
-        "word": "in",
-        "start": 176.18,
-        "end": 176.24
-    },
-    {
-        "word": "contact",
-        "start": 176.3,
-        "end": 176.68
-    },
-    {
-        "word": "with",
-        "start": 176.72,
-        "end": 176.821
-    },
-    {
-        "word": "the",
-        "start": 176.861,
-        "end": 176.941
-    },
-    {
-        "word": "people,",
-        "start": 176.981,
-        "end": 177.301
+        "start": 52.339,
+        "end": 52.799
     },
     {
         "word": "and",
-        "start": 177.501,
-        "end": 177.581
-    },
-    {
-        "word": "trading",
-        "start": 177.661,
-        "end": 177.962
-    },
-    {
-        "word": "favors",
-        "start": 178.022,
-        "end": 178.422
-    },
-    {
-        "word": "and",
-        "start": 178.482,
-        "end": 178.562
-    },
-    {
-        "word": "jobs",
-        "start": 178.602,
-        "end": 178.923
-    },
-    {
-        "word": "for",
-        "start": 179.023,
-        "end": 179.143
-    },
-    {
-        "word": "votes,",
-        "start": 179.203,
-        "end": 179.483
-    },
-    {
-        "word": "corruption,",
-        "start": 179.984,
-        "end": 180.464
-    },
-    {
-        "word": "poverty,",
-        "start": 180.544,
-        "end": 180.925
-    },
-    {
-        "word": "and",
-        "start": 181.005,
-        "end": 181.085
-    },
-    {
-        "word": "poor",
-        "start": 181.165,
-        "end": 181.385
-    },
-    {
-        "word": "living",
-        "start": 181.425,
-        "end": 181.665
-    },
-    {
-        "word": "conditions",
-        "start": 181.705,
-        "end": 182.166
-    },
-    {
-        "word": "triggered",
-        "start": 182.486,
-        "end": 182.826
-    },
-    {
-        "word": "movements",
-        "start": 182.866,
-        "end": 183.227
-    },
-    {
-        "word": "bent",
-        "start": 183.307,
-        "end": 183.507
-    },
-    {
-        "word": "on",
-        "start": 183.607,
-        "end": 183.667
-    },
-    {
-        "word": "reform.",
-        "start": 183.727,
-        "end": 184.148
-    },
-    {
-        "word": "Progressives",
-        "start": 184.688,
-        "end": 185.229
-    },
-    {
-        "word": "thought",
-        "start": 185.289,
-        "end": 185.549
-    },
-    {
-        "word": "that",
-        "start": 185.629,
-        "end": 185.769
-    },
-    {
-        "word": "providing",
-        "start": 185.809,
-        "end": 186.21
-    },
-    {
-        "word": "a",
-        "start": 186.23,
-        "end": 186.27
-    },
-    {
-        "word": "better",
-        "start": 186.35,
-        "end": 186.59
-    },
-    {
-        "word": "education,",
-        "start": 186.65,
-        "end": 187.211
-    },
-    {
-        "word": "a",
-        "start": 187.451,
-        "end": 187.491
-    },
-    {
-        "word": "safer",
-        "start": 187.551,
-        "end": 187.851
-    },
-    {
-        "word": "environment,",
-        "start": 187.911,
-        "end": 188.472
-    },
-    {
-        "word": "a",
-        "start": 188.732,
-        "end": 188.772
-    },
-    {
-        "word": "more",
-        "start": 188.812,
-        "end": 188.992
-    },
-    {
-        "word": "efficient",
-        "start": 189.032,
-        "end": 189.393
-    },
-    {
-        "word": "workplace,",
-        "start": 189.433,
-        "end": 189.933
-    },
-    {
-        "word": "and",
-        "start": 190.093,
-        "end": 190.234
-    },
-    {
-        "word": "a",
-        "start": 190.254,
-        "end": 190.294
-    },
-    {
-        "word": "more",
-        "start": 190.334,
-        "end": 190.494
-    },
-    {
-        "word": "honest",
-        "start": 190.554,
-        "end": 190.834
-    },
-    {
-        "word": "government",
-        "start": 190.874,
-        "end": 191.275
-    },
-    {
-        "word": "could",
-        "start": 191.515,
-        "end": 191.675
-    },
-    {
-        "word": "solve",
-        "start": 191.795,
-        "end": 192.156
-    },
-    {
-        "word": "society's",
-        "start": 192.196,
-        "end": 192.676
-    },
-    {
-        "word": "ills.",
-        "start": 192.776,
-        "end": 192.976
-    },
-    {
-        "word": "And",
-        "start": 193.277,
-        "end": 193.397
-    },
-    {
-        "word": "they",
-        "start": 193.677,
-        "end": 193.817
-    },
-    {
-        "word": "sought",
-        "start": 193.857,
-        "end": 194.057
-    },
-    {
-        "word": "to",
-        "start": 194.097,
-        "end": 194.177
-    },
-    {
-        "word": "use",
-        "start": 194.338,
-        "end": 194.478
+        "start": 53.259,
+        "end": 53.339
     },
     {
         "word": "the",
-        "start": 194.518,
-        "end": 194.578
+        "start": 53.379,
+        "end": 53.479
     },
     {
-        "word": "government",
-        "start": 194.638,
-        "end": 194.978
-    },
-    {
-        "word": "as",
-        "start": 195.058,
-        "end": 195.138
-    },
-    {
-        "word": "a",
-        "start": 195.198,
-        "end": 195.239
-    },
-    {
-        "word": "tool",
-        "start": 195.319,
-        "end": 195.599
-    },
-    {
-        "word": "for",
-        "start": 195.659,
-        "end": 195.779
-    },
-    {
-        "word": "change.",
-        "start": 195.859,
-        "end": 196.219
-    },
-    {
-        "word": "politicians,",
-        "start": 196.82,
-        "end": 197.543
-    },
-    {
-        "word": "journalists,",
-        "start": 197.644,
-        "end": 198.166
-    },
-    {
-        "word": "writers,",
-        "start": 198.286,
-        "end": 198.628
-    },
-    {
-        "word": "and",
-        "start": 198.809,
-        "end": 198.909
-    },
-    {
-        "word": "many",
-        "start": 199.05,
-        "end": 199.311
-    },
-    {
-        "word": "college-educated",
-        "start": 199.391,
-        "end": 200.194
-    },
-    {
-        "word": "people",
-        "start": 200.235,
-        "end": 200.516
-    },
-    {
-        "word": "living",
-        "start": 200.616,
-        "end": 200.918
-    },
-    {
-        "word": "in",
-        "start": 200.958,
-        "end": 201.038
-    },
-    {
-        "word": "urban",
-        "start": 201.118,
-        "end": 201.359
-    },
-    {
-        "word": "areas",
-        "start": 201.44,
-        "end": 201.721
-    },
-    {
-        "word": "fought",
-        "start": 201.962,
-        "end": 202.223
-    },
-    {
-        "word": "for",
-        "start": 202.263,
-        "end": 202.404
-    },
-    {
-        "word": "reforms",
-        "start": 202.464,
-        "end": 202.926
-    },
-    {
-        "word": "that",
-        "start": 203.067,
-        "end": 203.207
-    },
-    {
-        "word": "continued",
-        "start": 203.247,
-        "end": 203.79
-    },
-    {
-        "word": "up",
-        "start": 203.97,
-        "end": 204.071
-    },
-    {
-        "word": "until",
-        "start": 204.131,
-        "end": 204.392
-    },
-    {
-        "word": "the",
-        "start": 204.432,
-        "end": 204.533
-    },
-    {
-        "word": "onset",
-        "start": 204.693,
-        "end": 205.035
+        "word": "value",
+        "start": 53.539,
+        "end": 53.94
     },
     {
         "word": "of",
-        "start": 205.055,
-        "end": 205.115
+        "start": 54.0,
+        "end": 54.06
+    },
+    {
+        "word": "American",
+        "start": 54.14,
+        "end": 54.64
+    },
+    {
+        "word": "goods",
+        "start": 54.68,
+        "end": 54.88
+    },
+    {
+        "word": "rose.",
+        "start": 54.96,
+        "end": 55.3
+    },
+    {
+        "word": "America's",
+        "start": 55.981,
+        "end": 56.481
+    },
+    {
+        "word": "abundance",
+        "start": 56.541,
+        "end": 57.021
+    },
+    {
+        "word": "of",
+        "start": 57.081,
+        "end": 57.161
+    },
+    {
+        "word": "natural",
+        "start": 57.261,
+        "end": 57.641
+    },
+    {
+        "word": "resources",
+        "start": 57.681,
+        "end": 58.282
+    },
+    {
+        "word": "played",
+        "start": 58.402,
+        "end": 58.642
+    },
+    {
+        "word": "a",
+        "start": 58.662,
+        "end": 58.682
+    },
+    {
+        "word": "key",
+        "start": 58.762,
+        "end": 58.962
+    },
+    {
+        "word": "role",
+        "start": 59.022,
+        "end": 59.302
+    },
+    {
+        "word": "in",
+        "start": 59.402,
+        "end": 59.462
+    },
+    {
+        "word": "the",
+        "start": 59.482,
+        "end": 59.562
+    },
+    {
+        "word": "rise",
+        "start": 59.622,
+        "end": 59.863
+    },
+    {
+        "word": "of",
+        "start": 59.903,
+        "end": 59.963
+    },
+    {
+        "word": "big",
+        "start": 60.023,
+        "end": 60.243
+    },
+    {
+        "word": "business",
+        "start": 60.263,
+        "end": 60.663
+    },
+    {
+        "word": "during",
+        "start": 60.703,
+        "end": 60.923
+    },
+    {
+        "word": "that",
+        "start": 60.963,
+        "end": 61.103
+    },
+    {
+        "word": "time.",
+        "start": 61.143,
+        "end": 61.423
+    },
+    {
+        "word": "Water-powered",
+        "start": 62.024,
+        "end": 62.804
+    },
+    {
+        "word": "industrial",
+        "start": 62.884,
+        "end": 63.524
+    },
+    {
+        "word": "machines.",
+        "start": 63.584,
+        "end": 64.065
+    },
+    {
+        "word": "forests",
+        "start": 64.705,
+        "end": 65.145
+    },
+    {
+        "word": "provided",
+        "start": 65.225,
+        "end": 65.665
+    },
+    {
+        "word": "lumber,",
+        "start": 65.705,
+        "end": 66.085
+    },
+    {
+        "word": "coal",
+        "start": 66.625,
+        "end": 66.925
+    },
+    {
+        "word": "and",
+        "start": 66.985,
+        "end": 67.086
+    },
+    {
+        "word": "iron",
+        "start": 67.286,
+        "end": 67.526
+    },
+    {
+        "word": "ore",
+        "start": 67.686,
+        "end": 67.806
+    },
+    {
+        "word": "were",
+        "start": 67.866,
+        "end": 68.026
+    },
+    {
+        "word": "mined",
+        "start": 68.086,
+        "end": 68.366
+    },
+    {
+        "word": "from",
+        "start": 68.406,
+        "end": 68.546
+    },
+    {
+        "word": "the",
+        "start": 68.566,
+        "end": 68.646
+    },
+    {
+        "word": "ground.",
+        "start": 68.686,
+        "end": 69.026
+    },
+    {
+        "word": "America's",
+        "start": 69.666,
+        "end": 70.206
+    },
+    {
+        "word": "population",
+        "start": 70.246,
+        "end": 70.846
+    },
+    {
+        "word": "grew",
+        "start": 70.886,
+        "end": 71.106
+    },
+    {
+        "word": "as",
+        "start": 71.286,
+        "end": 71.366
+    },
+    {
+        "word": "well",
+        "start": 71.466,
+        "end": 71.706
+    },
+    {
+        "word": "as",
+        "start": 71.767,
+        "end": 71.847
+    },
+    {
+        "word": "immigrants",
+        "start": 72.007,
+        "end": 72.427
+    },
+    {
+        "word": "entered",
+        "start": 72.567,
+        "end": 72.827
+    },
+    {
+        "word": "the",
+        "start": 72.847,
+        "end": 72.927
+    },
+    {
+        "word": "country",
+        "start": 72.987,
+        "end": 73.427
+    },
+    {
+        "word": "seeking",
+        "start": 73.487,
+        "end": 73.807
+    },
+    {
+        "word": "greater",
+        "start": 73.867,
+        "end": 74.227
+    },
+    {
+        "word": "opportunity",
+        "start": 74.287,
+        "end": 74.907
+    },
+    {
+        "word": "and",
+        "start": 75.267,
+        "end": 75.387
+    },
+    {
+        "word": "a",
+        "start": 75.427,
+        "end": 75.467
+    },
+    {
+        "word": "better",
+        "start": 75.527,
+        "end": 75.807
+    },
+    {
+        "word": "way",
+        "start": 75.827,
+        "end": 75.967
+    },
+    {
+        "word": "of",
+        "start": 76.007,
+        "end": 76.067
+    },
+    {
+        "word": "life,",
+        "start": 76.167,
+        "end": 76.407
+    },
+    {
+        "word": "causing",
+        "start": 76.948,
+        "end": 77.288
+    },
+    {
+        "word": "the",
+        "start": 77.328,
+        "end": 77.408
+    },
+    {
+        "word": "nation's",
+        "start": 77.468,
+        "end": 77.888
+    },
+    {
+        "word": "population",
+        "start": 77.948,
+        "end": 78.608
+    },
+    {
+        "word": "to",
+        "start": 78.688,
+        "end": 78.808
+    },
+    {
+        "word": "more",
+        "start": 78.848,
+        "end": 79.048
+    },
+    {
+        "word": "than",
+        "start": 79.108,
+        "end": 79.228
+    },
+    {
+        "word": "double.",
+        "start": 79.268,
+        "end": 79.588
+    },
+    {
+        "word": "Booming",
+        "start": 80.228,
+        "end": 80.508
+    },
+    {
+        "word": "business",
+        "start": 80.548,
+        "end": 80.968
+    },
+    {
+        "word": "led",
+        "start": 81.088,
+        "end": 81.289
+    },
+    {
+        "word": "to",
+        "start": 81.349,
+        "end": 81.469
+    },
+    {
+        "word": "an",
+        "start": 81.489,
+        "end": 81.549
+    },
+    {
+        "word": "increase",
+        "start": 81.669,
+        "end": 82.069
+    },
+    {
+        "word": "in",
+        "start": 82.129,
+        "end": 82.209
+    },
+    {
+        "word": "investments",
+        "start": 82.249,
+        "end": 82.769
+    },
+    {
+        "word": "in",
+        "start": 82.869,
+        "end": 82.929
+    },
+    {
+        "word": "corporate",
+        "start": 83.009,
+        "end": 83.389
+    },
+    {
+        "word": "stocks",
+        "start": 83.429,
+        "end": 83.769
+    },
+    {
+        "word": "and",
+        "start": 83.829,
+        "end": 83.929
+    },
+    {
+        "word": "bonds,",
+        "start": 83.969,
+        "end": 84.369
+    },
+    {
+        "word": "providing",
+        "start": 84.889,
+        "end": 85.329
+    },
+    {
+        "word": "companies",
+        "start": 85.389,
+        "end": 85.809
+    },
+    {
+        "word": "with",
+        "start": 85.85,
+        "end": 85.97
+    },
+    {
+        "word": "the",
+        "start": 85.99,
+        "end": 86.07
+    },
+    {
+        "word": "capital",
+        "start": 86.11,
+        "end": 86.51
+    },
+    {
+        "word": "they",
+        "start": 86.55,
+        "end": 86.69
+    },
+    {
+        "word": "needed",
+        "start": 86.75,
+        "end": 87.03
+    },
+    {
+        "word": "to",
+        "start": 87.09,
+        "end": 87.19
+    },
+    {
+        "word": "expand",
+        "start": 87.25,
+        "end": 87.75
+    },
+    {
+        "word": "operations.",
+        "start": 87.81,
+        "end": 88.43
+    },
+    {
+        "word": "Banks",
+        "start": 89.01,
+        "end": 89.25
+    },
+    {
+        "word": "sprang",
+        "start": 89.29,
+        "end": 89.57
+    },
+    {
+        "word": "up",
+        "start": 89.65,
+        "end": 89.73
+    },
+    {
+        "word": "throughout",
+        "start": 89.79,
+        "end": 90.15
+    },
+    {
+        "word": "the",
+        "start": 90.21,
+        "end": 90.29
+    },
+    {
+        "word": "country",
+        "start": 90.33,
+        "end": 90.791
+    },
+    {
+        "word": "and",
+        "start": 90.951,
+        "end": 91.031
+    },
+    {
+        "word": "made",
+        "start": 91.091,
+        "end": 91.291
+    },
+    {
+        "word": "loans",
+        "start": 91.371,
+        "end": 91.671
+    },
+    {
+        "word": "to",
+        "start": 91.731,
+        "end": 91.811
+    },
+    {
+        "word": "businesses.",
+        "start": 91.851,
+        "end": 92.371
+    },
+    {
+        "word": "American",
+        "start": 93.071,
+        "end": 93.531
+    },
+    {
+        "word": "cities",
+        "start": 93.571,
+        "end": 93.891
+    },
+    {
+        "word": "grew",
+        "start": 93.971,
+        "end": 94.171
+    },
+    {
+        "word": "larger",
+        "start": 94.212,
+        "end": 94.672
+    },
+    {
+        "word": "as",
+        "start": 94.932,
+        "end": 95.012
+    },
+    {
+        "word": "people",
+        "start": 95.132,
+        "end": 95.452
+    },
+    {
+        "word": "flocked",
+        "start": 95.532,
+        "end": 95.832
+    },
+    {
+        "word": "there",
+        "start": 95.892,
+        "end": 96.112
+    },
+    {
+        "word": "in",
+        "start": 96.212,
+        "end": 96.292
+    },
+    {
+        "word": "search",
+        "start": 96.372,
+        "end": 96.632
+    },
+    {
+        "word": "of",
+        "start": 96.672,
+        "end": 96.733
+    },
+    {
+        "word": "income",
+        "start": 96.893,
+        "end": 97.333
+    },
+    {
+        "word": "and",
+        "start": 97.593,
+        "end": 97.693
+    },
+    {
+        "word": "opportunity.",
+        "start": 97.813,
+        "end": 98.473
+    },
+    {
+        "word": "While",
+        "start": 99.013,
+        "end": 99.213
+    },
+    {
+        "word": "some",
+        "start": 99.273,
+        "end": 99.454
+    },
+    {
+        "word": "city",
+        "start": 99.514,
+        "end": 99.754
+    },
+    {
+        "word": "residents",
+        "start": 99.794,
+        "end": 100.234
+    },
+    {
+        "word": "lived",
+        "start": 100.354,
+        "end": 100.614
+    },
+    {
+        "word": "in",
+        "start": 100.654,
+        "end": 100.734
+    },
+    {
+        "word": "great",
+        "start": 100.794,
+        "end": 101.034
+    },
+    {
+        "word": "luxury,",
+        "start": 101.074,
+        "end": 101.534
+    },
+    {
+        "word": "and",
+        "start": 101.935,
+        "end": 102.055
+    },
+    {
+        "word": "many",
+        "start": 102.155,
+        "end": 102.375
+    },
+    {
+        "word": "people",
+        "start": 102.435,
+        "end": 102.775
+    },
+    {
+        "word": "benefited",
+        "start": 102.875,
+        "end": 103.355
+    },
+    {
+        "word": "from",
+        "start": 103.395,
+        "end": 103.535
+    },
+    {
+        "word": "electricity",
+        "start": 103.595,
+        "end": 104.255
+    },
+    {
+        "word": "and",
+        "start": 104.376,
+        "end": 104.476
+    },
+    {
+        "word": "running",
+        "start": 104.536,
+        "end": 104.816
+    },
+    {
+        "word": "water,",
+        "start": 104.836,
+        "end": 105.116
+    },
+    {
+        "word": "poverty",
+        "start": 105.616,
+        "end": 106.056
+    },
+    {
+        "word": "increased",
+        "start": 106.096,
+        "end": 106.576
+    },
+    {
+        "word": "among",
+        "start": 106.656,
+        "end": 106.896
+    },
+    {
+        "word": "most",
+        "start": 106.957,
+        "end": 107.177
+    },
+    {
+        "word": "workers,",
+        "start": 107.237,
+        "end": 107.637
+    },
+    {
+        "word": "who",
+        "start": 108.117,
+        "end": 108.237
+    },
+    {
+        "word": "worked",
+        "start": 108.277,
+        "end": 108.497
+    },
+    {
+        "word": "extremely",
+        "start": 108.577,
+        "end": 109.117
+    },
+    {
+        "word": "long",
+        "start": 109.177,
+        "end": 109.377
+    },
+    {
+        "word": "hours",
+        "start": 109.417,
+        "end": 109.778
+    },
+    {
+        "word": "in",
+        "start": 109.938,
+        "end": 110.018
+    },
+    {
+        "word": "sometimes",
+        "start": 110.078,
+        "end": 110.558
+    },
+    {
+        "word": "unhealthy",
+        "start": 110.798,
+        "end": 111.338
+    },
+    {
+        "word": "or",
+        "start": 111.498,
+        "end": 111.598
+    },
+    {
+        "word": "unsafe",
+        "start": 111.798,
+        "end": 112.199
+    },
+    {
+        "word": "conditions.",
+        "start": 112.239,
+        "end": 112.759
+    },
+    {
+        "word": "The",
+        "start": 113.359,
+        "end": 113.459
+    },
+    {
+        "word": "poor",
+        "start": 113.499,
+        "end": 113.759
+    },
+    {
+        "word": "lived",
+        "start": 113.839,
+        "end": 114.099
+    },
+    {
+        "word": "crowded",
+        "start": 114.219,
+        "end": 114.54
+    },
+    {
+        "word": "together",
+        "start": 114.56,
+        "end": 114.94
+    },
+    {
+        "word": "in",
+        "start": 115.02,
+        "end": 115.12
+    },
+    {
+        "word": "slums",
+        "start": 115.18,
+        "end": 115.56
+    },
+    {
+        "word": "where",
+        "start": 116.02,
+        "end": 116.201
+    },
+    {
+        "word": "overwork,",
+        "start": 116.321,
+        "end": 116.821
+    },
+    {
+        "word": "poor",
+        "start": 117.221,
+        "end": 117.441
+    },
+    {
+        "word": "sanitation,",
+        "start": 117.501,
+        "end": 118.262
+    },
+    {
+        "word": "and",
+        "start": 118.482,
+        "end": 118.602
+    },
+    {
+        "word": "unhealthy",
+        "start": 118.802,
+        "end": 119.282
+    },
+    {
+        "word": "diets",
+        "start": 119.342,
+        "end": 119.742
+    },
+    {
+        "word": "made",
+        "start": 120.022,
+        "end": 120.223
+    },
+    {
+        "word": "disease",
+        "start": 120.263,
+        "end": 120.643
+    },
+    {
+        "word": "rampant.",
+        "start": 120.703,
+        "end": 121.143
+    },
+    {
+        "word": "Additionally,",
+        "start": 121.743,
+        "end": 122.304
+    },
+    {
+        "word": "the",
+        "start": 122.524,
+        "end": 122.624
+    },
+    {
+        "word": "massive",
+        "start": 122.704,
+        "end": 123.104
+    },
+    {
+        "word": "population",
+        "start": 123.144,
+        "end": 123.764
+    },
+    {
+        "word": "increase",
+        "start": 123.844,
+        "end": 124.305
+    },
+    {
+        "word": "brought",
+        "start": 124.385,
+        "end": 124.625
+    },
+    {
+        "word": "about",
+        "start": 124.665,
+        "end": 124.845
+    },
+    {
+        "word": "intense",
+        "start": 124.905,
+        "end": 125.305
+    },
+    {
+        "word": "competition",
+        "start": 125.365,
+        "end": 125.946
+    },
+    {
+        "word": "for",
+        "start": 125.986,
+        "end": 126.106
+    },
+    {
+        "word": "jobs,",
+        "start": 126.146,
+        "end": 126.526
+    },
+    {
+        "word": "eventually",
+        "start": 127.006,
+        "end": 127.506
+    },
+    {
+        "word": "leading",
+        "start": 127.566,
+        "end": 127.847
+    },
+    {
+        "word": "to",
+        "start": 127.887,
+        "end": 127.987
+    },
+    {
+        "word": "high",
+        "start": 128.027,
+        "end": 128.227
+    },
+    {
+        "word": "unemployment.",
+        "start": 128.267,
+        "end": 128.907
+    },
+    {
+        "word": "Economic",
+        "start": 129.507,
+        "end": 129.948
+    },
+    {
+        "word": "depressions",
+        "start": 129.988,
+        "end": 130.488
+    },
+    {
+        "word": "further",
+        "start": 130.568,
+        "end": 130.928
+    },
+    {
+        "word": "slowed",
+        "start": 131.048,
+        "end": 131.348
+    },
+    {
+        "word": "the",
+        "start": 131.368,
+        "end": 131.448
+    },
+    {
+        "word": "economy",
+        "start": 131.488,
+        "end": 131.949
+    },
+    {
+        "word": "in",
+        "start": 131.969,
+        "end": 132.009
+    },
+    {
+        "word": "1873,",
+        "start": 132.029,
+        "end": 132.209
+    },
+    {
+        "word": "1884,",
+        "start": 132.249,
+        "end": 132.349
+    },
+    {
+        "word": "1893,",
+        "start": 132.369,
+        "end": 132.529
+    },
+    {
+        "word": "and",
+        "start": 132.549,
+        "end": 132.629
+    },
+    {
+        "word": "1907.",
+        "start": 132.669,
+        "end": 132.869
+    },
+    {
+        "word": "Meanwhile,",
+        "start": 138.492,
+        "end": 139.012
+    },
+    {
+        "word": "people",
+        "start": 139.272,
+        "end": 139.613
+    },
+    {
+        "word": "in",
+        "start": 139.653,
+        "end": 139.733
+    },
+    {
+        "word": "the",
+        "start": 139.773,
+        "end": 139.853
+    },
+    {
+        "word": "South",
+        "start": 139.913,
+        "end": 140.173
+    },
+    {
+        "word": "were",
+        "start": 140.213,
+        "end": 140.373
+    },
+    {
+        "word": "struggling.",
+        "start": 140.433,
+        "end": 140.973
+    },
+    {
+        "word": "They",
+        "start": 141.494,
+        "end": 141.654
+    },
+    {
+        "word": "lagged",
+        "start": 141.714,
+        "end": 142.034
+    },
+    {
+        "word": "behind",
+        "start": 142.114,
+        "end": 142.514
+    },
+    {
+        "word": "economically",
+        "start": 142.594,
+        "end": 143.235
+    },
+    {
+        "word": "and",
+        "start": 143.455,
+        "end": 143.555
+    },
+    {
+        "word": "were",
+        "start": 143.615,
+        "end": 143.755
+    },
+    {
+        "word": "faced",
+        "start": 143.835,
+        "end": 144.155
+    },
+    {
+        "word": "with",
+        "start": 144.175,
+        "end": 144.295
+    },
+    {
+        "word": "the",
+        "start": 144.335,
+        "end": 144.435
+    },
+    {
+        "word": "task",
+        "start": 144.475,
+        "end": 144.876
+    },
+    {
+        "word": "of",
+        "start": 144.936,
+        "end": 144.996
+    },
+    {
+        "word": "rebuilding",
+        "start": 145.096,
+        "end": 145.636
+    },
+    {
+        "word": "their",
+        "start": 145.676,
+        "end": 145.856
+    },
+    {
+        "word": "war-torn",
+        "start": 145.916,
+        "end": 146.416
+    },
+    {
+        "word": "society.",
+        "start": 146.456,
+        "end": 146.997
+    },
+    {
+        "word": "The",
+        "start": 147.537,
+        "end": 147.637
+    },
+    {
+        "word": "South",
+        "start": 147.717,
+        "end": 147.977
+    },
+    {
+        "word": "remained",
+        "start": 148.057,
+        "end": 148.398
+    },
+    {
+        "word": "primarily",
+        "start": 148.478,
+        "end": 149.118
+    },
+    {
+        "word": "agricultural.",
+        "start": 149.218,
+        "end": 149.898
+    },
+    {
+        "word": "Although",
+        "start": 150.439,
+        "end": 150.719
+    },
+    {
+        "word": "mechanization",
+        "start": 150.759,
+        "end": 151.459
+    },
+    {
+        "word": "allowed",
+        "start": 151.519,
+        "end": 151.799
+    },
+    {
+        "word": "farmers",
+        "start": 151.879,
+        "end": 152.28
+    },
+    {
+        "word": "to",
+        "start": 152.36,
+        "end": 152.48
+    },
+    {
+        "word": "increase",
+        "start": 152.54,
+        "end": 152.92
+    },
+    {
+        "word": "their",
+        "start": 152.98,
+        "end": 153.14
+    },
+    {
+        "word": "yields,",
+        "start": 153.18,
+        "end": 153.58
+    },
+    {
+        "word": "their",
+        "start": 153.981,
+        "end": 154.141
+    },
+    {
+        "word": "costs",
+        "start": 154.181,
+        "end": 154.541
+    },
+    {
+        "word": "also",
+        "start": 154.681,
+        "end": 154.941
+    },
+    {
+        "word": "rose",
+        "start": 155.021,
+        "end": 155.361
+    },
+    {
+        "word": "as",
+        "start": 155.902,
+        "end": 156.002
+    },
+    {
+        "word": "middlemen",
+        "start": 156.122,
+        "end": 156.562
+    },
+    {
+        "word": "such",
+        "start": 156.602,
+        "end": 156.782
+    },
+    {
+        "word": "as",
+        "start": 156.842,
+        "end": 156.942
+    },
+    {
+        "word": "railway",
+        "start": 157.062,
+        "end": 157.563
+    },
+    {
+        "word": "and",
+        "start": 157.723,
+        "end": 157.823
+    },
+    {
+        "word": "mill",
+        "start": 157.903,
+        "end": 158.103
+    },
+    {
+        "word": "owners",
+        "start": 158.163,
+        "end": 158.503
+    },
+    {
+        "word": "took",
+        "start": 158.583,
+        "end": 158.783
+    },
+    {
+        "word": "a",
+        "start": 158.863,
+        "end": 158.883
+    },
+    {
+        "word": "large",
+        "start": 158.983,
+        "end": 159.304
+    },
+    {
+        "word": "share",
+        "start": 159.384,
+        "end": 159.664
+    },
+    {
+        "word": "of",
+        "start": 159.744,
+        "end": 159.824
+    },
+    {
+        "word": "what",
+        "start": 159.884,
+        "end": 160.024
+    },
+    {
+        "word": "would",
+        "start": 160.064,
+        "end": 160.204
+    },
+    {
+        "word": "otherwise",
+        "start": 160.264,
+        "end": 160.724
+    },
+    {
+        "word": "have",
+        "start": 160.804,
+        "end": 160.924
+    },
+    {
+        "word": "been",
+        "start": 160.965,
+        "end": 161.125
+    },
+    {
+        "word": "profit.",
+        "start": 161.165,
+        "end": 161.565
+    },
+    {
+        "word": "Moreover,",
+        "start": 162.155,
+        "end": 162.655
+    },
+    {
+        "word": "the",
+        "start": 162.995,
+        "end": 163.095
+    },
+    {
+        "word": "best",
+        "start": 163.155,
+        "end": 163.416
+    },
+    {
+        "word": "land",
+        "start": 163.496,
+        "end": 163.736
+    },
+    {
+        "word": "was",
+        "start": 163.796,
+        "end": 163.916
+    },
+    {
+        "word": "farmed",
+        "start": 164.076,
+        "end": 164.436
+    },
+    {
+        "word": "by",
+        "start": 164.496,
+        "end": 164.636
+    },
+    {
+        "word": "tenant",
+        "start": 164.716,
+        "end": 165.016
+    },
+    {
+        "word": "farmers,",
+        "start": 165.056,
+        "end": 165.456
+    },
+    {
+        "word": "while",
+        "start": 165.636,
+        "end": 165.876
+    },
+    {
+        "word": "small,",
+        "start": 165.957,
+        "end": 166.317
+    },
+    {
+        "word": "independent",
+        "start": 166.877,
+        "end": 167.417
+    },
+    {
+        "word": "farmers",
+        "start": 167.437,
+        "end": 167.897
+    },
+    {
+        "word": "were",
+        "start": 167.977,
+        "end": 168.117
+    },
+    {
+        "word": "generally",
+        "start": 168.197,
+        "end": 168.658
+    },
+    {
+        "word": "poor.",
+        "start": 168.718,
+        "end": 169.038
+    },
+    {
+        "word": "Tenant",
+        "start": 169.578,
+        "end": 169.858
+    },
+    {
+        "word": "farmers",
+        "start": 169.898,
+        "end": 170.318
+    },
+    {
+        "word": "worked",
+        "start": 170.378,
+        "end": 170.598
+    },
+    {
+        "word": "the",
+        "start": 170.638,
+        "end": 170.718
+    },
+    {
+        "word": "land",
+        "start": 170.758,
+        "end": 171.099
+    },
+    {
+        "word": "and",
+        "start": 171.319,
+        "end": 171.419
+    },
+    {
+        "word": "paid",
+        "start": 171.479,
+        "end": 171.719
+    },
+    {
+        "word": "the",
+        "start": 171.739,
+        "end": 171.819
+    },
+    {
+        "word": "landowner",
+        "start": 171.859,
+        "end": 172.359
+    },
+    {
+        "word": "in",
+        "start": 172.459,
+        "end": 172.559
+    },
+    {
+        "word": "rent",
+        "start": 172.659,
+        "end": 172.939
+    },
+    {
+        "word": "or",
+        "start": 173.099,
+        "end": 173.199
+    },
+    {
+        "word": "crops.",
+        "start": 173.259,
+        "end": 173.64
+    },
+    {
+        "word": "Because",
+        "start": 174.22,
+        "end": 174.54
+    },
+    {
+        "word": "tenant",
+        "start": 174.62,
+        "end": 174.92
+    },
+    {
+        "word": "farmers",
+        "start": 174.96,
+        "end": 175.38
+    },
+    {
+        "word": "had",
+        "start": 175.46,
+        "end": 175.64
+    },
+    {
+        "word": "little",
+        "start": 175.74,
+        "end": 175.98
+    },
+    {
+        "word": "motivation",
+        "start": 176.02,
+        "end": 176.641
+    },
+    {
+        "word": "to",
+        "start": 176.701,
+        "end": 176.821
+    },
+    {
+        "word": "improve",
+        "start": 176.881,
+        "end": 177.321
+    },
+    {
+        "word": "land",
+        "start": 177.401,
+        "end": 177.621
+    },
+    {
+        "word": "they",
+        "start": 177.641,
+        "end": 177.761
+    },
+    {
+        "word": "did",
+        "start": 177.801,
+        "end": 177.921
+    },
+    {
+        "word": "not",
+        "start": 177.961,
+        "end": 178.141
+    },
+    {
+        "word": "own,",
+        "start": 178.261,
+        "end": 178.421
+    },
+    {
+        "word": "and",
+        "start": 178.942,
+        "end": 179.062
+    },
+    {
+        "word": "landowners",
+        "start": 179.122,
+        "end": 179.722
+    },
+    {
+        "word": "had",
+        "start": 179.802,
+        "end": 179.962
+    },
+    {
+        "word": "little",
+        "start": 180.042,
+        "end": 180.282
+    },
+    {
+        "word": "control",
+        "start": 180.322,
+        "end": 180.742
+    },
+    {
+        "word": "over",
+        "start": 180.822,
+        "end": 180.982
+    },
+    {
+        "word": "production,",
+        "start": 181.022,
+        "end": 181.523
+    },
+    {
+        "word": "the",
+        "start": 182.003,
+        "end": 182.083
+    },
+    {
+        "word": "economy",
+        "start": 182.143,
+        "end": 182.683
+    },
+    {
+        "word": "in",
+        "start": 182.783,
+        "end": 182.863
+    },
+    {
+        "word": "the",
+        "start": 182.883,
+        "end": 182.963
+    },
+    {
+        "word": "South",
+        "start": 183.043,
+        "end": 183.323
+    },
+    {
+        "word": "remained",
+        "start": 183.383,
+        "end": 183.784
+    },
+    {
+        "word": "stagnant.",
+        "start": 183.844,
+        "end": 184.404
+    },
+    {
+        "word": "The",
+        "start": 185.044,
+        "end": 185.164
+    },
+    {
+        "word": "government",
+        "start": 185.204,
+        "end": 185.605
+    },
+    {
+        "word": "at",
+        "start": 185.645,
+        "end": 185.705
+    },
+    {
+        "word": "the",
+        "start": 185.745,
+        "end": 185.825
+    },
+    {
+        "word": "time",
+        "start": 185.885,
+        "end": 186.205
+    },
+    {
+        "word": "was",
+        "start": 186.265,
+        "end": 186.405
+    },
+    {
+        "word": "characterized",
+        "start": 186.505,
+        "end": 187.246
+    },
+    {
+        "word": "by",
+        "start": 187.306,
+        "end": 187.426
+    },
+    {
+        "word": "corruption.",
+        "start": 187.466,
+        "end": 187.987
+    },
+    {
+        "word": "Political",
+        "start": 188.547,
+        "end": 189.028
+    },
+    {
+        "word": "machines",
+        "start": 189.088,
+        "end": 189.508
+    },
+    {
+        "word": "formed,",
+        "start": 189.588,
+        "end": 189.989
+    },
+    {
+        "word": "maintaining",
+        "start": 190.429,
+        "end": 190.95
+    },
+    {
+        "word": "close",
+        "start": 191.03,
+        "end": 191.35
+    },
+    {
+        "word": "contact",
+        "start": 191.41,
+        "end": 191.89
+    },
+    {
+        "word": "with",
+        "start": 191.93,
+        "end": 192.051
+    },
+    {
+        "word": "the",
+        "start": 192.091,
+        "end": 192.151
+    },
+    {
+        "word": "people",
+        "start": 192.211,
+        "end": 192.591
+    },
+    {
+        "word": "and",
+        "start": 192.751,
+        "end": 192.831
+    },
+    {
+        "word": "trading",
+        "start": 192.951,
+        "end": 193.312
+    },
+    {
+        "word": "favors",
+        "start": 193.352,
+        "end": 193.752
+    },
+    {
+        "word": "and",
+        "start": 193.852,
+        "end": 193.932
+    },
+    {
+        "word": "jobs",
+        "start": 193.992,
+        "end": 194.293
+    },
+    {
+        "word": "for",
+        "start": 194.353,
+        "end": 194.493
+    },
+    {
+        "word": "votes.",
+        "start": 194.533,
+        "end": 194.833
+    },
+    {
+        "word": "Corruption,",
+        "start": 195.454,
+        "end": 195.974
+    },
+    {
+        "word": "poverty",
+        "start": 196.314,
+        "end": 196.815
+    },
+    {
+        "word": "and",
+        "start": 197.015,
+        "end": 197.135
+    },
+    {
+        "word": "poor",
+        "start": 197.195,
+        "end": 197.436
+    },
+    {
+        "word": "living",
+        "start": 197.496,
+        "end": 197.716
+    },
+    {
+        "word": "conditions",
+        "start": 197.756,
+        "end": 198.256
+    },
+    {
+        "word": "triggered",
+        "start": 198.436,
+        "end": 198.777
+    },
+    {
+        "word": "reform",
+        "start": 198.817,
+        "end": 199.177
+    },
+    {
+        "word": "movements.",
+        "start": 199.217,
+        "end": 199.598
+    },
+    {
+        "word": "Progressives",
+        "start": 200.198,
+        "end": 200.738
+    },
+    {
+        "word": "believed",
+        "start": 200.798,
+        "end": 201.239
+    },
+    {
+        "word": "that",
+        "start": 201.299,
+        "end": 201.439
+    },
+    {
+        "word": "providing",
+        "start": 201.479,
+        "end": 201.919
+    },
+    {
+        "word": "better",
+        "start": 201.979,
+        "end": 202.239
+    },
+    {
+        "word": "education,",
+        "start": 202.319,
+        "end": 202.92
+    },
+    {
+        "word": "a",
+        "start": 203.36,
+        "end": 203.4
+    },
+    {
+        "word": "safer",
+        "start": 203.48,
+        "end": 203.82
+    },
+    {
+        "word": "environment,",
+        "start": 203.88,
+        "end": 204.441
+    },
+    {
+        "word": "more",
+        "start": 204.821,
+        "end": 204.981
+    },
+    {
+        "word": "efficient",
+        "start": 205.021,
+        "end": 205.421
+    },
+    {
+        "word": "workplaces,",
+        "start": 205.441,
+        "end": 206.142
+    },
+    {
+        "word": "and",
+        "start": 206.462,
+        "end": 206.582
+    },
+    {
+        "word": "a",
+        "start": 206.602,
+        "end": 206.622
+    },
+    {
+        "word": "more",
+        "start": 206.802,
+        "end": 206.982
+    },
+    {
+        "word": "honest",
+        "start": 207.022,
+        "end": 207.323
+    },
+    {
+        "word": "government",
+        "start": 207.383,
+        "end": 207.823
+    },
+    {
+        "word": "could",
+        "start": 207.863,
+        "end": 208.023
+    },
+    {
+        "word": "solve",
+        "start": 208.063,
+        "end": 208.343
+    },
+    {
+        "word": "society's",
+        "start": 208.403,
+        "end": 208.964
+    },
+    {
+        "word": "problems,",
+        "start": 209.024,
+        "end": 209.504
+    },
+    {
+        "word": "and",
+        "start": 209.944,
+        "end": 210.044
+    },
+    {
+        "word": "they",
+        "start": 210.084,
+        "end": 210.204
+    },
+    {
+        "word": "sought",
+        "start": 210.265,
+        "end": 210.505
+    },
+    {
+        "word": "to",
+        "start": 210.525,
+        "end": 210.585
+    },
+    {
+        "word": "use",
+        "start": 210.665,
+        "end": 210.785
+    },
+    {
+        "word": "the",
+        "start": 210.805,
+        "end": 210.905
+    },
+    {
+        "word": "government",
+        "start": 210.945,
+        "end": 211.385
+    },
+    {
+        "word": "as",
+        "start": 211.505,
+        "end": 211.585
+    },
+    {
+        "word": "a",
+        "start": 211.645,
+        "end": 211.665
+    },
+    {
+        "word": "tool",
+        "start": 211.725,
+        "end": 212.026
+    },
+    {
+        "word": "for",
+        "start": 212.086,
+        "end": 212.206
+    },
+    {
+        "word": "change.",
+        "start": 212.246,
+        "end": 212.646
+    },
+    {
+        "word": "Politicians,",
+        "start": 213.246,
+        "end": 213.967
+    },
+    {
+        "word": "journalists,",
+        "start": 214.287,
+        "end": 214.887
+    },
+    {
+        "word": "writers,",
+        "start": 215.248,
+        "end": 215.708
+    },
+    {
+        "word": "and",
+        "start": 215.868,
+        "end": 215.988
+    },
+    {
+        "word": "many",
+        "start": 216.108,
+        "end": 216.348
+    },
+    {
+        "word": "college-educated",
+        "start": 216.408,
+        "end": 217.449
+    },
+    {
+        "word": "people",
+        "start": 217.509,
+        "end": 217.849
+    },
+    {
+        "word": "living",
+        "start": 217.929,
+        "end": 218.25
+    },
+    {
+        "word": "in",
+        "start": 218.31,
+        "end": 218.37
+    },
+    {
+        "word": "urban",
+        "start": 218.51,
+        "end": 218.75
+    },
+    {
+        "word": "areas",
+        "start": 218.85,
+        "end": 219.21
+    },
+    {
+        "word": "fought",
+        "start": 219.33,
+        "end": 219.57
+    },
+    {
+        "word": "for",
+        "start": 219.611,
+        "end": 219.751
+    },
+    {
+        "word": "reforms",
+        "start": 219.771,
+        "end": 220.271
+    },
+    {
+        "word": "that",
+        "start": 220.331,
+        "end": 220.471
+    },
+    {
+        "word": "continued",
+        "start": 220.511,
+        "end": 221.111
+    },
+    {
+        "word": "until",
+        "start": 221.212,
+        "end": 221.432
+    },
+    {
+        "word": "the",
+        "start": 221.472,
+        "end": 221.552
+    },
+    {
+        "word": "onset",
+        "start": 221.672,
+        "end": 222.052
+    },
+    {
+        "word": "of",
+        "start": 222.132,
+        "end": 222.212
     },
     {
         "word": "World",
-        "start": 205.175,
-        "end": 205.376
+        "start": 222.312,
+        "end": 222.632
     },
     {
         "word": "War",
-        "start": 205.416,
-        "end": 205.557
+        "start": 222.672,
+        "end": 222.893
     },
     {
         "word": "I.",
-        "start": 205.577,
-        "end": 205.617
+        "start": 223.033,
+        "end": 223.093
     }
 ]

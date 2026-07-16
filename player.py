@@ -200,7 +200,8 @@ def main():
     current_time_secs = 0.0
     audio_start_timestamp_offset = 0.0  
     total_audio_length = 0.0
-    LOOK_AHEAD_SECS = 0.05
+    LOOK_AHEAD_SECS = 0.025
+    VISUAL_SPEED_MULTIPLIER = 0.997
     
     dragging_pbar = False
     was_playing_before_drag = False
@@ -218,7 +219,7 @@ def main():
     voice_btn_width = 120  # Widened specifically so "WOMAN" doesn't clip or spill out
     menu_gap = 24
 
-    SUBTITLE_Y_POSITION = 472
+    SUBTITLE_Y_POSITION = 467
     
     # Start Audio Button - Centered perfectly in the middle of the window
     play_btn = Button(
@@ -442,7 +443,13 @@ def main():
             
             if not dragging_pbar:
                 if pygame.mixer.music.get_busy():
-                    current_time_secs += dt_secs
+                    elapsed_audio_secs = pygame.mixer.music.get_pos() / 1000.0
+
+                    if elapsed_audio_secs <= 0.0:
+                        current_time_secs = audio_start_timestamp_offset
+                    else:
+                        current_time_secs = (elapsed_audio_secs * VISUAL_SPEED_MULTIPLIER) + audio_start_timestamp_offset
+                    
                     if current_time_secs > total_audio_length:
                         current_time_secs = total_audio_length
                 else:

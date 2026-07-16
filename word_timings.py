@@ -3,7 +3,8 @@ import whisperx
 from tqdm import tqdm  # Make sure to run 'pip install tqdm' if you don't have it
 
 device = "cpu"
-audio_file = "audio1_woman.wav"
+audio_file = input()
+output_filename = input()
 batch_size = 8 
 compute_type = "int8" 
 
@@ -50,7 +51,6 @@ for segment in tqdm(aligned_result["segments"], desc="Processing audio segments"
                 })
 
 # Save to a text/json file for your mouth playback loop
-output_filename = "cues1_woman_words.json"
 print(f"\n💾 Saving data to {output_filename}...")
 with open(output_filename, "w", encoding="utf-8") as f:
     json.dump(word_timings, f, indent=4)
