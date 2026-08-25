@@ -180,8 +180,8 @@ class TextSelectionScreen:
         total_menu_height = (2 * btn_height) + 30
         start_y = (height - total_menu_height) // 2 + 60
         
-        self.btn_txt1 = Button(start_x, start_y, btn_width, btn_height, "Text 1: Industrial Growth in the US")
-        self.btn_txt2 = Button(start_x, start_y + btn_height + 30, btn_width, btn_height, "Text 2: Confucianism")
+        self.btn_txt1 = Button(start_x, start_y, btn_width, btn_height, "Text 1")
+        self.btn_txt2 = Button(start_x, start_y + btn_height + 30, btn_width, btn_height, "Text 2")
         
         try:
             self.title_font = pygame.font.SysFont("comicsansms", 48, bold=True)

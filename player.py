@@ -8,31 +8,31 @@ from robot import RobotFace
 from menu_assets import Button, TextSelectionScreen
 
 prefix = '/home/robotics/Downloads/'
-# prefix = ''
+prefix = ''
 
 CONFIGS = {
     "TEXT_1": {
-        "man": { # /home/robotics/Downloads/
-            "wav_path": prefix + "audio1_man.wav",
-            "cues_path": prefix + "cues1_man.txt",
-            "words_path": prefix + "cues1_man_words.json"
-        },
+        # "man": { # /home/robotics/Downloads/
+        #     "wav_path": prefix + "audio1_man.wav",
+        #     "cues_path": prefix + "cues1_man.txt",
+        #     "words_path": prefix + "cues1_man_words.json"
+        # },
         "woman": {
-            "wav_path": prefix + "audio1_woman.wav",
-            "cues_path": prefix + "cues1_woman.txt",
-            "words_path": prefix + "cues1_woman_words.json"
+            "wav_path": prefix + "audio1.wav",
+            "cues_path": prefix + "cues1.txt",
+            "words_path": prefix + "words1.json"
         }
     },
     "TEXT_2": {
-        "man": {
-            "wav_path": prefix + "audio2_man.wav",
-            "cues_path": prefix + "cues2_man.txt",
-            "words_path": prefix + "cues2_man_words.json"
-        },
+        # "man": {
+        #     "wav_path": prefix + "audio2_man.wav",
+        #     "cues_path": prefix + "cues2_man.txt",
+        #     "words_path": prefix + "cues2_man_words.json"
+        # },
         "woman": {
-            "wav_path": prefix + "audio2_woman.wav",
-            "cues_path": prefix + "cues2_woman.txt",
-            "words_path": prefix + "cues2_woman_words.json"
+            "wav_path": prefix + "audio2.wav",
+            "cues_path": prefix + "cues2.txt",
+            "words_path": prefix + "words2.json"
         }
     }
 }
@@ -182,7 +182,7 @@ def main():
         size=-16, 
         channels=2, 
         buffer=512, 
-        devicename=TARGET_DEVICE
+        # devicename=TARGET_DEVICE
     )
 
     os.environ['SDL_RENDER_SCALE_QUALITY'] = 'linear'
@@ -204,7 +204,7 @@ def main():
     current_text_words = []
     
     selected_config_key = None
-    current_voice = "man"  # Keeps track of global voice selection ("man" or "woman")
+    current_voice = "woman"  # Keeps track of global voice selection ("man" or "woman")
     mouth_cues = []
     start_times = []
     wav_path = ""
@@ -247,23 +247,23 @@ def main():
     )
 
     # Calculate total menu width dynamically accounting for the wider voice button
-    total_menu_w = (3 * pm_btn_size) + voice_btn_width + (3 * menu_gap)
+    total_menu_w = (3 * pm_btn_size) + (2 * menu_gap)
     start_x = (SCREEN_WIDTH - total_menu_w) // 2
     start_y = (SCREEN_HEIGHT - pm_btn_size) // 2 + 50
     
     # Re-mapped positions to account for varying widths smoothly
     resume_x = start_x
     switch_x = resume_x + pm_btn_size + menu_gap
-    voice_x  = switch_x + pm_btn_size + menu_gap
-    exit_x   = voice_x + voice_btn_width + menu_gap
+    exit_x   = switch_x + pm_btn_size + menu_gap
+    # voice_x  = switch_x + pm_btn_size + menu_gap
 
     pause_buttons = {
         "resume": Button(resume_x, start_y, pm_btn_size, pm_btn_size, "", 
                          color=(16, 185, 129), hover_color=(5, 150, 105), border_radius=40, icon_type="resume"),
         "switch": Button(switch_x, start_y, pm_btn_size, pm_btn_size, "", 
                          color=(217, 119, 6), hover_color=(180, 83, 9), border_radius=40, icon_type="switch"),
-        "voice":  Button(voice_x, start_y, voice_btn_width, pm_btn_size, "MAN", 
-                         color=(99, 102, 241), hover_color=(79, 70, 229), border_radius=24), # Reduced radius to match pill shape
+        # "voice":  Button(voice_x, start_y, voice_btn_width, pm_btn_size, "MAN", 
+        #                  color=(99, 102, 241), hover_color=(79, 70, 229), border_radius=24), # Reduced radius to match pill shape
         "exit":   Button(exit_x, start_y, pm_btn_size, pm_btn_size, "", 
                          color=(239, 68, 68), hover_color=(220, 38, 38), border_radius=40, icon_type="exit")
     }
@@ -305,12 +305,12 @@ def main():
                     cfg = CONFIGS[selection][current_voice]
                     wav_path = cfg["wav_path"]
 
-                    word_json_path = cfg["words_path"]
-                    if os.path.exists(word_json_path):
-                        with open(word_json_path, "r", encoding="utf-8") as f:
-                            current_text_words = json.load(f)
-                    else:
-                        current_text_words = []
+                    # word_json_path = cfg["words_path"]
+                    # if os.path.exists(word_json_path):
+                    #     with open(word_json_path, "r", encoding="utf-8") as f:
+                    #         current_text_words = json.load(f)
+                    # else:
+                    #     current_text_words = []
                     
                     mouth_cues = load_mouth_cues(cfg["cues_path"])
                     start_times = [cue["start"] for cue in mouth_cues]
@@ -367,38 +367,38 @@ def main():
                             pygame.mixer.music.stop()
                             state = "SELECTING"
 
-                        elif pause_buttons["voice"].is_clicked(event):
-                            # Toggle between voices
-                            current_voice = "woman" if current_voice == "man" else "man"
-                            pause_buttons["voice"].text = current_voice.upper()
+                        # elif pause_buttons["voice"].is_clicked(event):
+                        #     # Toggle between voices
+                        #     current_voice = "woman" if current_voice == "man" else "man"
+                        #     pause_buttons["voice"].text = current_voice.upper()
                             
-                            # Reload configurations with the newly toggled voice structure
-                            cfg = CONFIGS[selected_config_key][current_voice]
-                            wav_path = cfg["wav_path"]
-                            word_json_path = cfg["words_path"]
-                            if os.path.exists(word_json_path):
-                                with open(word_json_path, "r", encoding="utf-8") as f:
-                                    current_text_words = json.load(f)
-                            else:
-                                current_text_words = []
+                        #     # Reload configurations with the newly toggled voice structure
+                        #     cfg = CONFIGS[selected_config_key][current_voice]
+                        #     wav_path = cfg["wav_path"]
+                        #     word_json_path = cfg["words_path"]
+                        #     if os.path.exists(word_json_path):
+                        #         with open(word_json_path, "r", encoding="utf-8") as f:
+                        #             current_text_words = json.load(f)
+                        #     else:
+                        #         current_text_words = []
                                 
-                            mouth_cues = load_mouth_cues(cfg["cues_path"])
-                            start_times = [cue["start"] for cue in mouth_cues]
+                        #     mouth_cues = load_mouth_cues(cfg["cues_path"])
+                        #     start_times = [cue["start"] for cue in mouth_cues]
                             
-                            if os.path.exists(wav_path):
-                                pygame.mixer.music.load(wav_path)
-                                sound = pygame.mixer.Sound(wav_path)
-                                total_audio_length = sound.get_length()
+                        #     if os.path.exists(wav_path):
+                        #         pygame.mixer.music.load(wav_path)
+                        #         sound = pygame.mixer.Sound(wav_path)
+                        #         total_audio_length = sound.get_length()
                                 
-                                # --- THE FIX: Align the timing offset with the new play start point ---
-                                audio_start_timestamp_offset = current_time_secs
+                        #         # --- THE FIX: Align the timing offset with the new play start point ---
+                        #         audio_start_timestamp_offset = current_time_secs
                                 
-                                # Play and immediately pause to accurately sync track head position
-                                pygame.mixer.music.play(start=current_time_secs)
-                                pygame.mixer.music.pause()
-                            else:
-                                print(f"Warning: Audio file '{wav_path}' not found.")
-                                total_audio_length = 0.0
+                        #         # Play and immediately pause to accurately sync track head position
+                        #         pygame.mixer.music.play(start=current_time_secs)
+                        #         pygame.mixer.music.pause()
+                        #     else:
+                        #         print(f"Warning: Audio file '{wav_path}' not found.")
+                        #         total_audio_length = 0.0
 
                         elif pause_buttons['exit'].is_clicked(event):
                             running = False
@@ -445,7 +445,7 @@ def main():
             bot_face.update(dt)
             bot_face.draw(screen)
 
-            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
+            # draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
             overlay.fill((15, 23, 42, 200)) 
@@ -491,7 +491,7 @@ def main():
             bot_face.draw(screen)
 
             # Subtitles and Progress Bar now follow real-time speed seamlessly
-            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
+            # draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             draw_progress_bar(screen, pb_x, pb_y, pb_w, pb_h, current_time_secs, total_audio_length, alpha=alpha)
 
@@ -505,7 +505,7 @@ def main():
                 
             bot_face.draw(screen)
 
-            draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
+            # draw_subtitles(screen, current_text_words, current_time_secs, sub_font, SCREEN_WIDTH, SUBTITLE_Y_POSITION)
             
             overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
             overlay.fill((15, 23, 42, 200)) 
