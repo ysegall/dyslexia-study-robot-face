@@ -1,5 +1,6 @@
 import pygame
 import math
+import theme
 
 class Button:
     def __init__(
@@ -9,11 +10,11 @@ class Button:
         width,
         height,
         text="",
-        color=(30, 41, 59),          # Slate 800
-        hover_color=(79, 70, 229),       # Indigo 600
-        text_color=(251, 251, 251),      # Extra bright white for accessibility
+        color=theme.COLOR_RED_PRIMARY,
+        hover_color=theme.COLOR_RED_HOVER,
+        text_color=theme.COLOR_TEXT_LIGHT,
         border_radius=16,
-        icon_type=None                   # "play", "resume", "switch", or "exit"
+        icon_type=None
     ):
         self.rect = pygame.Rect(x, y, width, height)
         self.original_rect = self.rect.copy()
@@ -56,17 +57,15 @@ class Button:
         self.current_color = self.base_color.lerp(self.hover_color, self.hover_progress)
 
     def draw_supersampled_icon(self, screen, draw_rect):
-        # Create a 2x transparent surface for supersampled anti-aliasing
         w, h = draw_rect.width, draw_rect.height
         ss_surf = pygame.Surface((w * 2, h * 2), pygame.SRCALPHA)
         
         color = self.text_color
-        cx, cy = w, h  # Center of the 2x canvas
+        cx, cy = w, h
         
         if self.icon_type in ("play", "resume"):
-            # Perfectly centered right-pointing triangle (compensated optically for weight)
             size = min(w, h) * 0.45 * 2
-            offset_x = size * 0.08  # Shift slightly right to account for visual weight
+            offset_x = size * 0.08
             points = [
                 (cx - size * 0.35 + offset_x, cy - size * 0.5),
                 (cx - size * 0.35 + offset_x, cy + size * 0.5),
@@ -75,12 +74,10 @@ class Button:
             pygame.draw.polygon(ss_surf, color, points)
             
         elif self.icon_type == "switch":
-            # Sleek, modern cycle loop icon
             r = min(w, h) * 0.26 * 2
             thickness = 6
             arrow_size = 14
             
-            # Top arrow (left-to-right)
             y_top = cy - r * 0.4
             pygame.draw.line(ss_surf, color, (cx - r, y_top), (cx + r, y_top), thickness)
             pygame.draw.polygon(ss_surf, color, [
@@ -88,10 +85,8 @@ class Button:
                 (cx + r - arrow_size, y_top - arrow_size * 0.7),
                 (cx + r - arrow_size, y_top + arrow_size * 0.7)
             ])
-            # Left downward return hook
             pygame.draw.arc(ss_surf, color, (cx - r - r*0.4, y_top, r * 0.8, r * 0.8), math.pi/2, math.pi, thickness)
 
-            # Bottom arrow (right-to-left)
             y_bot = cy + r * 0.4
             pygame.draw.line(ss_surf, color, (cx + r, y_bot), (cx - r, y_bot), thickness)
             pygame.draw.polygon(ss_surf, color, [
@@ -99,25 +94,20 @@ class Button:
                 (cx - r + arrow_size, y_bot - arrow_size * 0.7),
                 (cx - r + arrow_size, y_bot + arrow_size * 0.7)
             ])
-            # Right upward return hook
             pygame.draw.arc(ss_surf, color, (cx + r - r*0.4, y_bot - r*0.8, r * 0.8, r * 0.8), 1.5*math.pi, 2*math.pi, thickness)
             
         elif self.icon_type == "exit":
-            # Pristine vector power standby symbol
             r = min(w, h) * 0.25 * 2
             thickness = 6
             
-            # Draw broken circle leaving the top open (from 120 degrees to 420 degrees)
             for deg in range(120, 421):
                 rad = math.radians(deg)
                 px = int(cx + r * math.cos(rad))
-                py = int(cy - r * math.sin(rad)) # standard negative sin to keep 90deg straight UP
+                py = int(cy - r * math.sin(rad))
                 pygame.draw.circle(ss_surf, color, (px, py), thickness // 2)
                 
-            # Vertical line centered in the break
             pygame.draw.line(ss_surf, color, (cx, cy - int(r * 1.1)), (cx, cy - int(r * 0.1)), thickness)
 
-        # Scale back down to 1x smoothly using bilinear filtering
         smooth_icon = pygame.transform.smoothscale(ss_surf, (w, h))
         screen.blit(smooth_icon, draw_rect.topleft)
 
@@ -140,14 +130,14 @@ class Button:
         # Shadow
         shadow_rect = pygame.Rect(draw_rect.x, draw_rect.y + 4, draw_rect.width, draw_rect.height)
         shadow_surface = pygame.Surface((shadow_rect.width, shadow_rect.height), pygame.SRCALPHA)
-        pygame.draw.rect(shadow_surface, (8, 10, 20, 40), (0, 0, draw_rect.width, draw_rect.height), border_radius=self.border_radius)
+        pygame.draw.rect(shadow_surface, theme.COLOR_SHADOW, (0, 0, draw_rect.width, draw_rect.height), border_radius=self.border_radius)
         screen.blit(shadow_surface, shadow_rect.topleft)
 
         # Button Core
         pygame.draw.rect(screen, self.current_color, draw_rect, border_radius=self.border_radius)
         
-        # Border outline
-        pygame.draw.rect(screen, (255, 255, 255), draw_rect, width=2, border_radius=self.border_radius)
+        # White border accent
+        pygame.draw.rect(screen, theme.COLOR_WHITE, draw_rect, width=2, border_radius=self.border_radius)
 
         if self.icon_type:
             self.draw_supersampled_icon(screen, draw_rect)
@@ -191,18 +181,20 @@ class TextSelectionScreen:
             self.sub_font = pygame.font.SysFont("arial", 24, bold=True)
 
     def draw(self, screen):
-        screen.fill((15, 23, 42)) 
+        screen.fill(theme.COLOR_BACKGROUND)
         
+        # Red ambient glow
         glow_surf = pygame.Surface((500, 500), pygame.SRCALPHA)
-        pygame.draw.circle(glow_surf, (79, 70, 229, 25), (250, 250), 250)
+        pygame.draw.circle(glow_surf, theme.COLOR_RED_GLOW, (250, 250), 250)
         glow_rect = glow_surf.get_rect(center=(self.width // 2, self.height // 2))
         screen.blit(glow_surf, glow_rect)
         
-        title_surf = self.title_font.render("Welcome!", True, (255, 255, 255))
+        # Title & Subtitle Text
+        title_surf = self.title_font.render("Welcome!", True, theme.COLOR_TEXT_DARK)
         title_rect = title_surf.get_rect(center=(self.width // 2, self.height // 2 - 160))
         screen.blit(title_surf, title_rect)
 
-        sub_surf = self.sub_font.render("Select one of the following texts to read:", True, (194, 205, 220))
+        sub_surf = self.sub_font.render("Select one of the following texts to read:", True, theme.COLOR_TEXT_MUTED)
         sub_rect = sub_surf.get_rect(center=(self.width // 2, self.height // 2 - 90))
         screen.blit(sub_surf, sub_rect)
 

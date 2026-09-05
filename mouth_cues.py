@@ -5,6 +5,38 @@ import subprocess
 import wave
 import audioop
 
+def subdivide_long_cues(cues, max_duration=0.25):
+    """
+    Splits long static vowel/consonant holds into distinct mouth movements 
+    to prevent frozen lips during multi-syllable phrases.
+    """
+    refined_cues = []
+    
+    for cue in cues:
+        start = cue["start"]
+        end = cue["end"]
+        shape = cue["value"]
+        duration = end - start
+        
+        # If a shape is held for too long (excluding background silence 'X')
+        if duration > max_duration and shape != "X":
+            # Subdivide into 2 or 3 smaller micro-cues
+            num_splits = int(duration / max_duration) + 1
+            step = duration / num_splits
+            
+            for i in range(num_splits):
+                sub_start = round(start + (i * step), 3)
+                sub_end = round(start + ((i + 1) * step), 3)
+                
+                # Briefly dip to a slightly narrower/closed shape on intermediate splits
+                sub_shape = shape if i % 2 == 0 else ("A" if shape in ["B", "C", "D"] else shape)
+                
+                refined_cues.append({"start": sub_start, "end": sub_end, "value": sub_shape})
+        else:
+            refined_cues.append(cue)
+            
+    return refined_cues
+
 def ensure_16k_mono(wav_path):
     """
     Checks the sample rate and channels of a WAV file.
@@ -138,7 +170,7 @@ def main():
     dialog_file = text_path if text_path else None
 
     # Run optimized Rhubarb
-    mouth_cues = run_rhubarb(rhubarb_path, wav_path, dialog_file)
+    mouth_cues = subdivide_long_cues(run_rhubarb(rhubarb_path, wav_path, dialog_file))
 
     # Save the cues as JSON format
     try:
